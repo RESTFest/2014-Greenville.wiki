@@ -38,4 +38,4 @@ Welcome to the 2014-greenville wiki!
    * [Snacks Onsite](wiki/Snacks-Onsite)
  * [What is RESTFest?](wiki/What-Is-RestFest)
    * [Read about Unconferences](wiki/Unconference)
-   * [How Do I Sign Up for RESTFest 2013?](wiki/Sign-Up)
+   * [How Do I Sign Up for RESTFest?](wiki/Sign-Up)
