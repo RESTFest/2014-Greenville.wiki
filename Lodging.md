@@ -22,6 +22,11 @@ If/when we know we have a discount or preferred hotel, we'll post it here.
       <td>2014-09-24 (Wed)</td>
       <td>2014-09-28 (Sun)</td>
     </tr>
-
+    <tr>
+      <td><a href="Sean-Cribbs">Sean Cribbs</a></td>
+      <td>Hampton Inn Downtown Greenville</td>
+      <td>2014-09-24 (Wed)</td>
+      <td>2014-09-28 (Sun)</td>
+    </tr>
   </tbody>
 </table>
