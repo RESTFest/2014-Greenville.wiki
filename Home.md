@@ -38,7 +38,7 @@ Welcome to the 2014-greenville wiki!
    * [Drinks/Dining Out](wiki/Drinks-Dining-Out)
    * [Snacks Onsite](wiki/Snacks-Onsite)
  * [What is RESTFest?](wiki/What-Is-RestFest)
-   * [What is a 'Five-inFive' Talk?)[wiki/Five-In-Five]
-   * [How Do I Schedule an Extended Talk?)[wiki/Extended-Talk]
+   * [What is a 'Five-inFive' Talk?](wiki/Five-In-Five)
+   * [How Do I Schedule an Extended Talk?](wiki/Extended-Talk)
    * [Read about Unconferences](wiki/Unconference)
    * [How Do I Sign Up for RESTFest?](wiki/Sign-Up)
