@@ -46,7 +46,7 @@ Here are some ideas to sate our physical thirst (not just for knowledge) and cur
 ####Dinner####
  * ad hoc 
 
-###Friday [Stack-Day](StackDay)###
+###Friday [Stack Day](Stack-Day)###
 ####Morning (10am)####
  * Goodies 
 
