@@ -14,7 +14,7 @@
         <li><a href="http://bizcoder.com">bizcoder.com</a></li>
         <li><a href="http://github.com/darrelmiller">github.com/darrelmiller</a></li>
         <li><a href="http://github.com/tavis-software">github.com/tavis-software</a></li>
-        <li><a href="mailto:darrel-AT-runscope-DOT-COM">darrel-AT-runscope-DOT-com</a></li>
+        <li><a href="mailto:darrel@runscope.com">darrel@runscope.com</a></li>
       </ul>    
     </td>
   <tr>
