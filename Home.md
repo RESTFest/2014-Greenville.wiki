@@ -29,6 +29,7 @@ Welcome to the 2014-greenville wiki!
    * Friday
      * [Stack Day Friday](wiki/Stack-Day)
      * [Keynote Friday](wiki/Keynote)
+     * [Game Night](wiki/Game-Night)
    * Saturday
      * [Talk Day Saturday](wiki/Talks)
      * [Closing Celebration](wiki/Closing-Celebration)
