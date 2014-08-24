@@ -8,3 +8,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Stephen Mizell](Stephen-Mizell)
  1. [Cameron Bytheway](Cameron-Bytheway)
  1. [Sean Cribbs](//github.com/seancribbs)
+ 1. [Darrel Miller](darrel-miller)
