@@ -10,7 +10,7 @@
     </td>
     <td valign="top">
       <ul>
-        <li><a href="http://twitter.com/darrel_miller">@darrel_millera></li>
+        <li><a href="http://twitter.com/darrel_miller">@darrel_miller</a></li>
         <li><a href="http://bizcoder.com">bizcoder.com</a></li>
         <li><a href="http://github.com/darrelmiller">github.com/darrelmiller</a></li>
         <li><a href="http://github.com/tavis-software">github.com/tavis-software</a></li>
