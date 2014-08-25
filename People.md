@@ -9,3 +9,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Cameron Bytheway](Cameron-Bytheway)
  1. [Sean Cribbs](//github.com/seancribbs)
  1. [Darrel Miller](darrel-miller)
+ 1. [Eric Oestrich](eric-oestrich)
