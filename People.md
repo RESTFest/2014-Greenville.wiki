@@ -7,7 +7,7 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Benjamin Young](Benjamin-Young)
  1. [Stephen Mizell](Stephen-Mizell)
  1. [Cameron Bytheway](Cameron-Bytheway)
- 1. [Sean Cribbs](//github.com/seancribbs)
+ 1. [Sean Cribbs](Sean-Cribbs)
  1. [Darrel Miller](darrel-miller)
  1. [Eric Oestrich](eric-oestrich)
  1. [Philippe Marsteau](Phil-Marsteau)
