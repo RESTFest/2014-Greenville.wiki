@@ -34,5 +34,11 @@ If/when we know we have a discount or preferred hotel, we'll post it here.
       <td>2014-09-24 (Wed)</td>
       <td>2014-09-28 (Sun)</td>
     </tr>
+    <tr>
+      <td><a href="Phil-Marsteau">Phil Marsteau</a></td>
+      <td><a href="http://www.tripadvisor.ca/Hotel_Review-g54258-d6484720-Reviews-Hampton_Inn_Greenville_I_385_Haywood_Mall-Greenville_South_Carolina.html">Hampton In Greenville / Haywood</a></td>
+      <td>2014-09-24 (Wed)</td>
+      <td>2014-09-28 (Sun)</td>
+    </tr>
   </tbody>
 </table>
