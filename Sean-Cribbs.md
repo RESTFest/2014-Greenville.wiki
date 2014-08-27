@@ -1,0 +1,72 @@
+<table>
+  <tr>
+    <td valign="top" width="20%">
+     <img src="https://avatars1.githubusercontent.com/u/1772?v=2&s=460" />
+    </td>
+    <td valign="top">
+      <p>Sr. Software Engineer at Basho Technologies</p>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><a href="http://twitter.com/seancribbs">@seancribbs</a></li>
+        <li><a href="http://github.com/seancribbs">github.com/seancribbs</a></li>
+        <li><a href="http://github.com/basho">github.com/basho</a></li>
+        <li><a href="mailto:sean@basho.com">sean@basho.com</a></li>
+      </ul>    
+    </td>
+  <tr>
+</table>
+
+<h3>Proposed Talks</h3>
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">HTTP: The Good Parts</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top">
+       [[Keynote]]
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+REST demands we think about resources, representations, and rich interactions; however, it's easy to forget the substrate upon which our beautiful hypermedia APIs "rest". HTTP has lots of interesting and powerful ways to enhance interaction and efficiency that most applications leave untapped because they focus so much on the act of processing a request, rather than the properties of the resource being requested. Let's look more closely at those HTTP features and then see how you can tap into them more declaratively with Webmachine.
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">
+   </td>
+  </tr>
+</table>
+<!--
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left"></th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top"></td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top"></td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top"></td>
+  </tr>
+</table>
+-->
