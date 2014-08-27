@@ -25,17 +25,24 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
+    <th valign="top" align="left">The Tools I Want</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
     <td valign="top">
-(<a href="Extended-Talk">Extended Talk</a> or <a href="Five-In-Five">Five-In-Five</a>) 
+<a href="Five-In-Five">Five-In-Five</a> 
     </td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
+Tooling for REST/Hypermedia design and implementation is pretty paltry. In this
+short talk I'll rant about how annoyed I get when trying to implement a REST-based
+API design and what I would like to see in the way of tooling in order by make my
+life, as a developer/architect, better. The good news is some people seem to be
+working on this problem -- and I'll talk about them. The bad news is I think not
+enough attention is paid to developer experience for REST/Hypermedia and I'll 
+make some suggestions on what can be done about it.
     </td>
   </tr>
   <tr>
