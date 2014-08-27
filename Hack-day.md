@@ -23,6 +23,7 @@ Users SHOULD be able to:
 
 Users MAY be able to:
 - delete a to-do item
+- *send a to-do item to another user*
 
 - get a list of category items
 - get a single category item
@@ -73,3 +74,4 @@ user items MAY have:
 - avatarUrl
 - dateCreated
 - dateUpdated
+- *userUrl (address of server that accepts "sent to-do items" for this user)*
