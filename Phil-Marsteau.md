@@ -4,7 +4,7 @@
      <img src="https://pbs.twimg.com/profile_images/1559777870/image_400x400.jpg" />
     </td>
     <td valign="top">
-      <p>As Dev Lead and Architect for <a href="http://www.oracle.com/" title="Oracle">Oracle</a>, my duties include designing and delivering REST style APIs. Recently I worked on building and standardizing a media type to be adopted by all Oracle teams. I also work closely with teams building mobile application on top of REST APIs.
+      <p>As Dev Lead and Architect for <a href="http://www.oracle.com/" title="Oracle">Oracle</a>, my duties include designing and delivering REST style APIs. Recently I worked on building and standardizing a media type to be adopted by all Oracle teams. I also work closely with teams building mobile applications on top of REST APIs.
 </p>
     </td>
     <td valign="top">
