@@ -1,1 +1,1 @@
-**[Home](home) - [People](people) - [Agenda](Agenda) - [Travel](Travel) - [What Is RestFest?](what-is-rest-fest)**
+**[Home](home) :: [Code of Conduct](http://www.restfest.org/code_of_conduct) :: [People](people) :: [Agenda](Agenda) :: [Travel](Travel) :: [What Is RestFest?](what-is-rest-fest)**
