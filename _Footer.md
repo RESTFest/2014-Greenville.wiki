@@ -1,1 +1,1 @@
-[Home](home)
+[Home](home) - [People](people)
