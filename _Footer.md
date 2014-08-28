@@ -1,1 +1,1 @@
-[Home](home) - [People](people)
+[Home](home) - [People](people) - [Agenda](Agenda) - [Travel](Travel)
