@@ -4,7 +4,12 @@
      <img src="https://avatars3.githubusercontent.com/u/799311?v=2&s=460" />
     </td>
     <td valign="top">
-      <p></p>
+      <p>
+        <ul>
+          <li>Distributed systems engineer at <a href="http://movementventures.com/">Movement Ventures</a></li>
+          <li>Author of the <a href="https://github.com/hypergroup/hyper-json">hyper+json media type</a>
+        </ul>
+     </p>
     </td>
     <td valign="top">
       <ul>
