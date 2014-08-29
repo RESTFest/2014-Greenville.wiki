@@ -12,3 +12,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Eric Oestrich](eric-oestrich)
  1. [Philippe Marsteau](Phil-Marsteau)
  1. [Larry Staton Jr.](Larry-Staton-Jr)
+ 1. [Dave Nolan](Dave-Nolan)
