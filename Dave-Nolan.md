@@ -1,7 +1,6 @@
 <table>
   <tr>
     <td valign="top" width="20%">
-     <img src="https://avatars3.githubusercontent.com/u/799311?v=2&s=460" />
     </td>
     <td valign="top">
       <p>
