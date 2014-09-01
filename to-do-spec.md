@@ -6,7 +6,7 @@ references. These references are based on [RFC2119](http://tools.ietf.org/html/r
 which outlines and meaning and use of these words.
 
 For those interested, there is also an [ALPS](http://alps.io/spec/) document
-that describes this specification.
+that [describes this specification](https://gist.github.com/mamund/0273c7b652a97baaedb2).
 
 ##### ACTIONS
 Users MUST be able to:
