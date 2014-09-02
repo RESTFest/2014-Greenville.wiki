@@ -15,5 +15,6 @@ Example StackDay topics:
 ### This Year's StackDay Talks:
 * Rob Zazueta - NARWHL: A Design Framework for Building Adaptable APIs
 * Mike Amundsen - CjExplorer : The generic Collection JSON Client App
+* Darrel Miller - Runscope : Continuous testing and monitoring of hypermedia APIs
 
 
