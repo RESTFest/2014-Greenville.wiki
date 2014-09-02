@@ -1,19 +1,21 @@
 <table>
   <tr>
     <td valign="top" width="20%">
-     <img src="http://www.gravatar.com/avatar/29b067fb844bd926c4a4812d04cb5a02.png" />
+     <img src="http://amundsen.com/images/mca-photos/mca-icon-d.jpg" />
     </td>
     <td valign="top">
-      <p>Developer Evangelist at <a href="http://twilio.com" title="Developer Evangelist at Twilio">Twilio</a>
+      <p>As API Architect at 
+<a href="http://layer7tech.com/" title="CA ? Layer 7 Technologies">CA / Layer 7 Technologies</a>, Mike Amundsen is Director of API Architecture and part of CA's <a href="htpp://apiacademy.co" title="API Academy">API Academy</a>. He is responsible for working with companies to provide insight into how best to capitalize on the myriad opportunities APIs present to both consumers and the enterprise.
 </p>
     </td>
     <td valign="top">
       <ul>
-        <li><a href="http://twitter.com/devinrader">@devinrader</a></li>
-        <li><a href="http://devinrader.info">devinrader.info</a></li>
-        <li><a href="http://github.com/devinrader">github.com/devinrader</a></li>
-        <li><a href="tel:+14156891014">+1.415.689.1014</a></li>
-        <li><a href="mailto:devin-AT-twilio-DOT-com">devin-AT-twilio-DOT-com</a></li>
+        <li><a href="http://twitter.com/mamund">@mamund</a></li>
+        <li><a href="http://amundsen.com">amundsen.com</a></li>
+        <li><a href="http//amundsen.com/blog/">amundsen.com/blog</a></li>
+        <li><a href="http://github.com/mamund">github.com/mamund</a></li>
+        <li><a href="tel:+18597571449">+1.859.757.1449</a></li>
+        <li><a href="mailto:mamund-AT-yahoo-DOT-COM">mamund-AT-yahoo-DOT-com</a></li>
       </ul>    
     </td>
   <tr>
@@ -23,7 +25,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
+    <th valign="top" align="left">The Tools I Want</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -34,7 +36,13 @@
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-
+Tooling for REST/Hypermedia design and implementation is pretty paltry. In this
+short talk I'll rant about how annoyed I get when trying to implement a REST-based
+API design and what I would like to see in the way of tooling in order by make my
+life, as a developer/architect, better. The good news is some people seem to be
+working on this problem -- and I'll talk about them. The bad news is I think not
+enough attention is paid to developer experience for REST/Hypermedia and I'll 
+make some suggestions on what can be done about it.
     </td>
   </tr>
   <tr>
