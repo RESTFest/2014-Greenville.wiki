@@ -23,7 +23,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">The Tools I Want</th>
+    <th valign="top" align="left"></th>
   </tr>
   <tr>
     <th valign="top">Level</th>
