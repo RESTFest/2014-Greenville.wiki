@@ -1,5 +1,3 @@
-## Steve Brownlee
-
 ![Steve Brownlee](https://dl.dropboxusercontent.com/u/8877868/presentation-headshot-small.png)
 
 Currently running front end development at Lonely Planet. Long time evangelist for hypermedia API development.
