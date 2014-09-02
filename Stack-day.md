@@ -17,3 +17,4 @@ Example StackDay topics:
 * Mike Amundsen - CjExplorer : The generic Collection JSON Client App
 * Darrel Miller - Runscope : Continuous testing and monitoring of hypermedia APIs
 * Cameron Bytheway - [poe-ui](https://github.com/poegroup/poe-ui) : UI toolset for consuming hypermedia APIs
+* Ted Epstein - [RepreZen](http://modelsolv.com/reprezen) : Next-Generation API Design Workbench
