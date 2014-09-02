@@ -11,4 +11,4 @@ Currently running front end development at Lonely Planet. Long time evangelist f
 
 ##### Tooling for writing hypermedia API clients
 
-A five minute talk about ideas I've been considering authoring to let client developers easily explore a hypermedia API, independent of media types used, and then potentially stub out views, view models, controllers, etc. for use in a project. Would need to have extension points so that others can write plugins to handle integration with their frameworks of choice.
+A [five in five](https://github.com/RESTFest/2014-Greenville/wiki/Five-In-Five) talk about ideas I've been considering authoring to let client developers easily explore a hypermedia API, independent of media types used, and then potentially stub out views, view models, controllers, etc. for use in a project. Would need to have extension points so that others can write plugins to handle integration with their frameworks of choice.
