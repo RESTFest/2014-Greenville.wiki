@@ -36,6 +36,7 @@
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
+Introducing <a href="https://github.com/hypergroup/hyper-json">hyper+json</a>, a media type built for simplicity and flexibility. I'd like to talk about the core decisions made and go through examples of real-world APIs using hyper+json, as well as a few tools for working with it both on the server and client.
     </td>
   </tr>
   <tr>
