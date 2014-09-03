@@ -15,5 +15,6 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Dave Nolan](Dave-Nolan)
  1. [Luke Stokes](Luke-Stokes)
  1. [Steve Brownlee](Steve-Brownlee)
+ 1. [Patrick Mueller](Patrick-Mueller)
  1. [[Kevin Swiber]]
  1. [[Matthew Dobson]]
