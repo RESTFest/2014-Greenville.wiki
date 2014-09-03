@@ -46,5 +46,11 @@ If/when we know we have a discount or preferred hotel, we'll post it here.
       <td>2014-09-24 (Wed)</td>
       <td>2014-09-28 (Sun)</td>
     </tr>
+    <tr>
+      <td>[[Kevin Swiber]]</td>
+      <td><a href="https://www.airbnb.com/rooms/1949276">Airbnb</a></td>
+      <td>2014-09-24 (Wed)</td>
+      <td>2014-09-28 (Sun)</td>
+    </tr>
   </tbody>
 </table>
