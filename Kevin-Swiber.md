@@ -4,7 +4,7 @@
      <img src="http://i.imgur.com/kzHH6U8.jpg" />
     </td>
     <td valign="top">
-      <p>Kevin has spent over a decade participating in software projects for enterprises and the community, sporting classy titles such as Sr. Software Engineer and Enterprise Architect.  He has a strong focus on creating strategies that spark innovation and facilitate growth within organizations.  Kevin is passionate about open collaboration and the benefits of free software.  He is the author of Siren, a hypermedia specification, as well as many open source software projects.  Kevin is the co-organizer of API Craft Conference, DetNode (the Detroit Node.js Meetup), and the regional API Craft Detroit Meetup.</p>
+      <p>Kevin has spent over a decade participating in software projects for enterprises and the community.  He is passionate about open collaboration and the benefits of free software.  Kevin is the author of <a href="http://sirenspec.org">Siren</a>, a hypermedia specification, as well as many open source software projects.  He is the co-organizer of API Craft Conference, DetNode (the Detroit Node.js Meetup), and the regional API Craft Detroit Meetup.</p>
     </td>
     <td valign="top">
       <ul>
