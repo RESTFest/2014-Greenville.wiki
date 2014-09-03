@@ -24,7 +24,7 @@
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top">Extended Talk</td>
+    <td valign="top">[[Extended Talk]]</td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
