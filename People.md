@@ -19,3 +19,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [[Matthew Dobson]]
  1. [Patrick Mueller](Patrick-Mueller)
  1. [[Steven Wade Jr]]
+ 1. [[Frances Hocutt]]
