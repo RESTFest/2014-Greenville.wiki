@@ -20,3 +20,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Patrick Mueller](Patrick-Mueller)
  1. [[Steven Wade Jr]]
  1. [[Frances Hocutt]]
+ 1. [[Josh Wingstrom]](josh-wingstrom)
