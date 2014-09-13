@@ -52,5 +52,11 @@ If/when we know we have a discount or preferred hotel, we'll post it here.
       <td>2014-09-24 (Wed)</td>
       <td>2014-09-28 (Sun)</td>
     </tr>
+    <tr>
+      <td>[[Stephen Mizell]]</td>
+      <td><a href="https://www.airbnb.com">Airbnb</a></td>
+      <td>2014-09-24 (Wed)</td>
+      <td>2014-09-27 (Sat)</td>
+    </tr>
   </tbody>
 </table>
