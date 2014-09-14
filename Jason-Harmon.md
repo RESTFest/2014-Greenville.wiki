@@ -1,6 +1,6 @@
 Jason Harmon is passionate about educating developers and business folks about building and consuming APIs. He evangelizes API's at apiux.com and co-organizes the AustinAPI.com Meetup. 
 
-As Head of API Design for Paypal, he collborates with architects across engineering to design REST APIs for all internal and external capabilities within Paypal. 
+As Head of API Design for Paypal, he collaborates with architects across engineering to design REST APIs for all internal and external capabilities within Paypal. 
 
 ![Jason Harmon](http://0.gravatar.com/avatar/c3eb23674185dc75778a7cd2f674d9d7?size=300)
 
