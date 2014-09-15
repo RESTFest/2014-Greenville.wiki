@@ -29,7 +29,7 @@
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"><a href="Extended-Talks">Extended Talk</a> </td>
+    <td valign="top"><a href="Extended-Talk">Extended Talk</a> </td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
