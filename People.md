@@ -24,3 +24,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Todd Grooms](Todd-Grooms)
  1. [Erik Mogensen](Mogsie)
  1. [Manoj Agarwal](Manoj-Agarwal)
+ 1. [Joel Clermont](Joel-Clermont)
