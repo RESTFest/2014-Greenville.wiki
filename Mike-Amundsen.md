@@ -25,6 +25,43 @@
 <table>
   <tr>
     <th valign="top">Title</th>
+    <th valign="top" align="left">It's not Open Data unless it's Usable Data</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Extended-Talks">Extended Talk</a> </td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+      Publishing Open Data is an important goal. However, simply dumping read-only data sets
+      onto the Web is not enough. Until people know what the data is about and how they can
+      manipulate the data to discover things, the data is not really open at all. This talk
+      covers some ideas on what usable data might look like, how we (as humans) discover
+      usability, and how data providers can create APIs and data services that meet common
+      discover-ability and usability expectations in order to offer truly Usable Data.
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+      <ul>
+        <li><a href="http://opendefinition.org/od/">Open Definition</a></li>
+        <li><a href="http://en.wikipedia.org/wiki/Usability">Usability</a> (Wikipedia)</li>
+        <li><a href="http://en.wikipedia.org/wiki/Data">Data</a> (Wikipedia)</li>
+        <li><a href="http://en.wikipedia.org/wiki/Mental_model">Mental Model</a> (Wikipedia)</li>
+        <li><a href="http://en.wikipedia.org/wiki/Information_theory">Information Theory</a> (Wikipedia)</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top"></td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <th valign="top">Title</th>
     <th valign="top" align="left">The Tools I Want</th>
   </tr>
   <tr>
