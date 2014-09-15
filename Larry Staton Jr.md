@@ -46,7 +46,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
+    <th valign="top" align="left">Hypermedia with Transit</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -54,7 +54,7 @@
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top"></td>
+    <td valign="top">[Transit](https://github.com/cognitect/transit-format) is a format and set of libraries for conveying values between applications written in different programming languages and is designed to be implemented as an encoding on top of formats for which high performance processors already exist, specifically JSON and MessagePack, neither of which have hypermedia capabilities. This talk will briefly look at how we can use Transit with hypermedia.</td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
