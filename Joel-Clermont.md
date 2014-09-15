@@ -34,11 +34,11 @@
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-<p>Link rot is a problem we've all encountered on the web. You read a blog post someone wrote last year, which links to a paper. That link is now dead. There's also issues with versioning. Technical content should be updated, but how do we know when the last time is this content changed? What did the previous version(s) look like? The <a href="https://archive.org/web/">Wayback Machine</a> is a noble initiative from the Internet Archive, but it can't solve this problem completely or efficiently.</p>
+<p>Link rot is a problem we've all encountered on the web. You read a blog post someone wrote last year, which links to a paper. That link is now dead. There are also issues with versioning. Technical content should be updated, but how do we know when this content was last changed? What did the previous version(s) look like? The <a href="https://archive.org/web/">Wayback Machine</a> is a noble initiative from the Internet Archive, but it can't solve this problem completely or efficiently.</p>
 
-<p>Enter IPFS, the Interplanetary File System. This project is a protocol, a file system and it's a mechanism for distributing and browsing content. Leveraging existing technologies like BitTorrent, Git and Kademlia it aims to solve the problems mentioned above, along with several others.</p>
+<p>Enter IPFS, the Interplanetary File System. This project is a protocol, a file system and a mechanism for distributing and browsing content. Leveraging existing technologies like BitTorrent, Git and Kademlia it aims to solve the problems mentioned above, along with several others.</p>
 
-<p>I'll give a whirlwind tour of the project, its goals and its current state, with hopes of inspiring you to check it out and contribute.</p>
+<p>I'll give a whirlwind tour of the project, its goals and its current state, with hopes of inspiring you to check it out and contribute your ideas.</p>
     </td>
   </tr>
   <tr>
