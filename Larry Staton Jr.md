@@ -54,7 +54,7 @@
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top">[Transit](https://github.com/cognitect/transit-format) is a format and set of libraries for conveying values between applications written in different programming languages and is designed to be implemented as an encoding on top of formats for which high performance processors already exist, specifically JSON and MessagePack, neither of which have hypermedia capabilities. This talk will briefly look at how we can use Transit with hypermedia.</td>
+    <td valign="top"><a href="https://github.com/cognitect/transit-format">Transit</a> is a format and set of libraries for conveying values between applications written in different programming languages and is designed to be implemented as an encoding on top of formats for which high performance processors already exist, specifically JSON and MessagePack, neither of which have hypermedia capabilities. This talk will briefly look at how we can use Transit with hypermedia.</td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
