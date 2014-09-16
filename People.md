@@ -26,3 +26,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Manoj Agarwal](Manoj-Agarwal)
  1. [Joel Clermont](Joel-Clermont)
  1. [Ben Longden](Ben-Longden)
+ 1. [John heintz](John-Heintz)
