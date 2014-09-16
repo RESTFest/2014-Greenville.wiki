@@ -22,7 +22,8 @@
 </table>
 
 <h3>Proposed Talks</h3>
-<table id="rest">
+<a name="rest"></a> 
+<table>
   <tr>
     <th valign="top">Title</th>
     <th valign="top" align="left">Is there a sufficiently stable definition of REST?</th>
