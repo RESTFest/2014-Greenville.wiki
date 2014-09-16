@@ -1,6 +1,8 @@
 ## Do you have a definition of REST to share?
 
-This page is for people to share their own definition of [**REST**](http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm). Add your entry below and don't edit other entries. Let's collect up a list and see where it leads.
+This project was inspired by a thread on APPS-DISCUSS ([Is there a sufficiently stable definition of REST?"](http://www.ietf.org/mail-archive/web/apps-discuss/current/msg12970.html)). I am impressed by the number of people weighing in on the thread and _how few_ of them a) are offering up a definition or pointing to one, and b) _how many_ of them are trying to convince everyone there is no need for a definition or that achieving one is impossible.
+
+So, I created this page to allow people to share their own definition of [**REST**](http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm). Add your entry below and don't edit other entries. Let's collect up a list and see where it leads.
 
 _NOTE: All this material will be shared as a part of my [RESTFest](http://restfest.org) [FiveInFive](FiveInFive) Talk "Is there a sufficiently stable definition of REST?" ([talk](http://b.mamund.com/1qSlM7d)). Don't add anything here you don't want a room full of Web Geeks (and the entire Internet) to see!_
 
