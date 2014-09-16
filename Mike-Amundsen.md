@@ -22,7 +22,6 @@
 </table>
 
 <h3>Proposed Talks</h3>
-<a name="rest"></a> 
 <table>
   <tr>
     <th valign="top">Title</th>
@@ -69,6 +68,7 @@ the Design of Network-based Software Architectures</a> (Fielding's Disseration)<
     <td valign="top"></td>
   </tr>
 </table>
+<a name="open-data"></a> 
 <table>
   <tr>
     <th valign="top">Title</th>
@@ -106,6 +106,7 @@ the Design of Network-based Software Architectures</a> (Fielding's Disseration)<
     <td valign="top"></td>
   </tr>
 </table>
+<a name="tools"></a> 
 <table>
   <tr>
     <th valign="top">Title</th>
