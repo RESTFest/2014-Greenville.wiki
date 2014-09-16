@@ -16,6 +16,7 @@ Welcome to the 2014-greenville wiki!
   </p>
 </td>
 <td>
+  <img src="https://pbs.twimg.com/media/Bxna4oXIEAAXCC7.png" width="150" />
 </td>
 </tr>
 </table>
