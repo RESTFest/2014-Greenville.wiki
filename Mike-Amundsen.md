@@ -25,6 +25,52 @@
 <table>
   <tr>
     <th valign="top">Title</th>
+    <th valign="top" align="left">Is there a sufficiently stable definition of REST?</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+      <p>
+      This question was posed on the APPS-DISCUSS list recently. 
+      I think it's a good question. While some would simply answer "No", I think we can do better.
+      REST is a style, not a spec but I think it can still be defined sufficiently. And a stable
+      definition could go a long way toward helping everyone understand each other just a bit better.
+      </p>
+      <p>
+      I think a useful definition will incorporate bits of Fielding's dissertation plus some of his 
+      commentary and blog postings, all within a framework similar to that used to define other 
+      styles such as "Impressionism", "Swedish Modern", and "Gothic."
+      </p>
+      <p>
+      Let's see if we can come up with something useful at RESTFest!
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+      <ul>
+        <li><a href="http://www.ietf.org/mail-archive/web/apps-discuss/current/msg12970.html">Is there a sufficiently stable definition of REST?</a> (APPS-DISCUSS Thread)</li>
+        <li><a href="http://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm">Architectural Styles and
+the Design of Network-based Software Architectures</a> (Fielding's Disseration)</li>
+        <li><a href="http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven">REST APIs must be hypertext-driven</a></li>
+        <li><a href="http://en.wikipedia.org/wiki/Impressionism">Impressionism</a> (Wikipedia)</li>
+        <li><a href="http://www.rfc-editor.org/rfc/rfc3233.txt">Defining the IETF</a> (an example)</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top"></td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <th valign="top">Title</th>
     <th valign="top" align="left">It's not Open Data unless it's Usable Data</th>
   </tr>
   <tr>
