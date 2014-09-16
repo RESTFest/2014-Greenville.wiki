@@ -62,6 +62,7 @@ the Design of Network-based Software Architectures</a> (Fielding's Disseration)<
         <li><a href="http://en.wikipedia.org/wiki/Representational_state_transfer">REST</a> (Wikipedia)</li>
         <li><a href="http://en.wikipedia.org/wiki/Impressionism">Impressionism</a> (Wikipedia)</li>
         <li><a href="http://www.rfc-editor.org/rfc/rfc3233.txt">Defining the IETF</a> (an example)</li>
+        <li><a href="REST-Definitions"><b>Add Your REST Definition HERE</b></a></li>
       </ul>
     </td>
   </tr>
