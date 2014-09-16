@@ -59,6 +59,7 @@
         <li><a href="http://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm">Architectural Styles and
 the Design of Network-based Software Architectures</a> (Fielding's Disseration)</li>
         <li><a href="http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven">REST APIs must be hypertext-driven</a> (Fielding blog post)</li>
+        <li><a href="http://en.wikipedia.org/wiki/Representational_state_transfer">REST</a> (Wikipedia)</li>
         <li><a href="http://en.wikipedia.org/wiki/Impressionism">Impressionism</a> (Wikipedia)</li>
         <li><a href="http://www.rfc-editor.org/rfc/rfc3233.txt">Defining the IETF</a> (an example)</li>
       </ul>
