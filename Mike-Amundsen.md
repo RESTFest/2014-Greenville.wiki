@@ -22,7 +22,7 @@
 </table>
 
 <h3>Proposed Talks</h3>
-<table>
+<table id="rest">
   <tr>
     <th valign="top">Title</th>
     <th valign="top" align="left">Is there a sufficiently stable definition of REST?</th>
@@ -57,7 +57,7 @@
         <li><a href="http://www.ietf.org/mail-archive/web/apps-discuss/current/msg12970.html">Is there a sufficiently stable definition of REST?</a> (APPS-DISCUSS Thread)</li>
         <li><a href="http://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm">Architectural Styles and
 the Design of Network-based Software Architectures</a> (Fielding's Disseration)</li>
-        <li><a href="http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven">REST APIs must be hypertext-driven</a></li>
+        <li><a href="http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven">REST APIs must be hypertext-driven</a> (Fielding blog post)</li>
         <li><a href="http://en.wikipedia.org/wiki/Impressionism">Impressionism</a> (Wikipedia)</li>
         <li><a href="http://www.rfc-editor.org/rfc/rfc3233.txt">Defining the IETF</a> (an example)</li>
       </ul>
