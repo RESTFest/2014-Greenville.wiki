@@ -25,7 +25,7 @@ _NOTE: All this material will be shared as a part of my [RESTFest](http://restfe
         - Self-descriptive messages (mandatory)
         - Hypermedia as the engine of application state (HATEOAS a.k.a the hypermedia constraint) (mandatory)
 
-    When mandatory constraints are observed, the following emergent properties surface:
+    When mandatory constraints are observed, the following emergent properties are elicited:
 
     - Performance
     - Scalability
