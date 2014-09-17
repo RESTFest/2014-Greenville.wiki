@@ -5,7 +5,7 @@
     </td>
     <td valign="top">
       <p>Sr. Director of Platform Development at  
-<a href="http://www.apiary.io/" title="Apiary">Apiary</a>
+<a href="http://www.apiary.io/" title="apiary">Apiary</a>
 </p>
     </td>
     <td valign="top">
