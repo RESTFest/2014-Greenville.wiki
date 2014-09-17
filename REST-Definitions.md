@@ -25,8 +25,6 @@ _NOTE: All this material will be shared as a part of my [RESTFest](http://restfe
         - Self-descriptive messages (mandatory)
         - Hypermedia as the engine of application state (HATEOAS a.k.a the hypermedia constraint) (mandatory)
 
-    All mandatory constraints **MUST** be observed for an architecture to be considered RESTful.
-
     When mandatory constraints are observed, the following emergent properties surface:
 
     - Performance
