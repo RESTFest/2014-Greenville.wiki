@@ -11,7 +11,7 @@
     <td valign="top">
       <ul>
         <li><a href="http://twitter.com/fosrias">@fosrias</a></li>
-        <li><a href="http://apiary.io">Apiary</a></li>
+        <li><a href="http://apiary.io">apiary</a></li>
         <li><a href="http://github.com/fosrias">github.com/fosrias</a></li>
         <li><a href="mailto:mark@runscope.com">mark-AT-apiary-DOT-io</a></li>
       </ul>    
