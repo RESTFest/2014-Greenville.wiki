@@ -35,8 +35,6 @@ _NOTE: All this material will be shared as a part of my [RESTFest](http://restfe
     - Modifiability
     - Visibility
     - Portability
-    - Reliability"
-
-    (Jeff Michaud)
+    - Reliability" (Jeff Michaud)
 
 * _"Representational state transfer (REST) is an abstraction of the architecture of the World Wide Web; more precisely, REST is an architectural style consisting of a coordinated set of architectural constraints applied to components, connectors, and data elements, within a distributed hypermedia system. REST ignores the details of component implementation and protocol syntax in order to focus on the roles of components, the constraints upon their interaction with other components, and their interpretation of significant data elements."_ [Wikipedia](http://en.wikipedia.org/wiki/Representational_state_transfer)
