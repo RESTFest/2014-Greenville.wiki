@@ -12,10 +12,10 @@ _NOTE: All this material will be shared as a part of my [RESTFest](http://restfe
 * Your definition here (Your name & link)
 * REST is an architectural style that can be applied to a distributed hypermedia system.
 
-It consists of the following constraints:
+    It consists of the following constraints:
 
-** Client–server (mandatory)
-- Stateless (mandatory)
+    - Client–server (mandatory)
+    - Stateless (mandatory)
 - Cacheable (mandatory)
 - Layered system (mandatory)
 - Code on demand (optional)
