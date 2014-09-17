@@ -23,7 +23,7 @@ _NOTE: All this material will be shared as a part of my [RESTFest](http://restfe
         - Identification of resources (mandatory)
         - Manipulation of resources through these representations (mandatory)
         - Self-descriptive messages (mandatory)
-        - Hypermedia as the engine of application state (HATEOAS a.k.a the hypermedia constraint (mandatory)
+        - Hypermedia as the engine of application state (HATEOAS a.k.a the hypermedia constraint) (mandatory)
 
     Mandatory constraints must be observed for an architecture to be considered RESTful.
 
