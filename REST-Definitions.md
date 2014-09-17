@@ -27,7 +27,7 @@ _NOTE: All this material will be shared as a part of my [RESTFest](http://restfe
 
     Mandatory constraints must be observed for an architecture to be considered RESTful.
 
-    When constraints are observed, the follwing emergent properties surface:
+    When constraints are observed, the following emergent properties surface:
 
     - Performance
     - Scalability
