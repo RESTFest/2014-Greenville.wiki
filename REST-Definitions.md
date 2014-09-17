@@ -10,7 +10,7 @@ _NOTE: All this material will be shared as a part of my [RESTFest](http://restfe
 
 ###"I think REST is defined as:"
 * Your definition here (Your name & link)
-REST is an architectural style that can be applied to a distributed hypermedia system.
+* REST is an architectural style that can be applied to a distributed hypermedia system.
 
 It consists of the following constraints:
 
