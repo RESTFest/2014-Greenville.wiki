@@ -21,7 +21,7 @@ _NOTE: All this material will be shared as a part of my [RESTFest](http://restfe
     - Code on demand (optional)
     - Uniform interface
         - Identification of resources (mandatory)
-        - Manipulation of resources through these representations (mandatory)
+        - Manipulation of resources through representations (mandatory)
         - Self-descriptive messages (mandatory)
         - Hypermedia as the engine of application state (HATEOAS a.k.a the hypermedia constraint) (mandatory)
 
