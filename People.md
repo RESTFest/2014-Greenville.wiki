@@ -28,3 +28,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Ben Longden](Ben-Longden)
  1. [John Heintz](John-Heintz)
  1. [Mark Foster](Mark-Foster)
+ 1. [Adam Magaluk](AdamMagaluk)
