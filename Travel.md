@@ -1,1 +1,1 @@
-See [Lodging] for travel plans!
+See [Lodging](https://github.com/RESTFest/2014-Greenville/wiki/Lodging) for travel plans! A      
