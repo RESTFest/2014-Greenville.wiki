@@ -4,7 +4,7 @@
      <img src="http://www.gravatar.com/avatar/b7e04a54912be326ddc0f1f9e5e9f7b4.png" />
     </td>
     <td valign="top">
-      <p>Senior Software Engineer at <a href="http://www.servosity.com">Servosity</a>. I build REST APIs, PHP and NodeJS apps with loads of web development experience mostly around WordPress and Drupal. 
+      <p>Senior Software Engineer at <a href="http://www.servosity.com">Servosity</a>. I build REST APIs, PHP, and NodeJS apps with loads of web development experience mostly around WordPress and Drupal. 
 </p>
     </td>
     <td valign="top">
