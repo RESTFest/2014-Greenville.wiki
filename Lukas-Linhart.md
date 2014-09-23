@@ -24,18 +24,18 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
+    <th valign="top" align="left">Missing hypermedia</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
     <td valign="top">
-(<a href="Extended-Talk">Extended Talk</a> or <a href="Five-In-Five">Five-In-Five</a>) 
+<a href="Five-In-Five">Five-In-Five</a>
     </td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-Questions I am missing in the Hypermedia debate.
+What am I missing in the Hypermedia debate.
     </td>
   </tr>
   <tr>
