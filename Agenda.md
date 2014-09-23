@@ -68,22 +68,27 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><img src="http://www.restfest.org/media/photos/608b8a13-2dd6-8344-dd53-295486fba321.png" alt="Basho"/>&#160;</td>
 </tr>
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">1:00-1:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;"><em>TBD</em></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">1:00-2:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><em>Extended Talks</em></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Select Attendees<br /></td>
 </tr>
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">1:30-4:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">2:00-3:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;"><strong>Five-in-Five Talks - Part I</strong> (about 7)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br /></td>
 </tr>
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">1:30-4:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;"><strong>Five-in-Five Talks - Part I</strong> (about 7)<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-3:45<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Break</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">3:45-5:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><strong>Five-in-Five Talks - Part II</strong> (about 7)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br /></td>
 </tr>
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">4:30-6:30</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">5:00-6:30</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;"><em>Dinner Break - wander Main St.</em></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">&#160;</td>
 </tr>
