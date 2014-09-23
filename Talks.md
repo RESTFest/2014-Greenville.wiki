@@ -4,6 +4,7 @@
 
 **Rob Zazueta** - Descriptor Languages and the Real Promised Land of Hypermedia
 
-**Saturday Morning**
 
+**Saturday Morning**
+**Darrel Miller** - What is the IETF, how does it work, and why should I care?
 
