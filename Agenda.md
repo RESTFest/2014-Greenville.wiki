@@ -74,7 +74,12 @@
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">1:30-4:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;"><strong>Five-in-Five Talks</strong> (about 15)<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><strong>Five-in-Five Talks - Part I</strong> (about 7)<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br /></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">1:30-4:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><strong>Five-in-Five Talks - Part I</strong> (about 7)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br /></td>
 </tr>
 <tr>
