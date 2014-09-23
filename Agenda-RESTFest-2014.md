@@ -205,7 +205,7 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
 <p style="text-align: left;"><strong>After Party<br /></strong></p>
 </td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;<a href="http://smartbear.com/"><img style="display: block; margin-left: auto; margin-right: auto;" src="/media/photos/f67d21fd-9743-7f54-3149-c37a39c464f6.png" alt="SmartBear" width="200" height="31" /></a></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;<a href="http://smartbear.com/"><img style="display: block; margin-left: auto; margin-right: auto;" src="http://www.restfest.org/media/photos/f67d21fd-9743-7f54-3149-c37a39c464f6.png" alt="SmartBear"/></a></td>
 </tr>
 </tbody>
 </table>
