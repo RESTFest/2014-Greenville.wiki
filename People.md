@@ -31,7 +31,7 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Adam Magaluk](AdamMagaluk)
  1. [Doug Cone](Doug-Cone)
  1. [Lorinda Brandon](lindybrandon)
- 1. [Francois Boudreault](FrancoisBoudreault)
+ 1. [Francois Boudreault](Francois-Boudreault)
  1. [Francois Collins](FrancoisCollins)
  1. [Devin Rader](Devin-Rader)
  1. [Lukas Linhart](Lukas-Linhart)
