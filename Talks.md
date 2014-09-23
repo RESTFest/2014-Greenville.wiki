@@ -2,6 +2,7 @@
 
 **Friday Afternoon**
 
+**Rob Zazueta** - Descriptor Languages and the Real Promised Land of Hypermedia
 
 **Saturday Morning**
 
