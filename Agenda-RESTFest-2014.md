@@ -1,0 +1,214 @@
+<h2 class="pagetitle">Schedule</h2>
+<div id="ddcol_0" class="contentcol page-3 col_main">
+	<div id="dditem_126" class="item html 27">
+		<a id="ddlink_126"></a>
+		<h3 class="ddheader">Thursday - Hypermedia Hack Day</h3>
+
+
+<table style="width: 95%;" border="0">
+<tbody>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8 AM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Registration, coffee, breakfast foods.</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8:30AM-5PM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
+<p><strong>Hypermedia API Bake Off!</strong></p>
+<p><em>Attendees will bring their best Hypermedia API skills and group-up (or  "cook" solo) to present their best variation on <a href="https://github.com/RESTFest/2014-Greenville/wiki/Hack%20Day">a Todo list spec current in progress on the wiki</a>.</em></p>
+</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Lunch</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>&#160;</strong><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong><img src="/media/photos/e4e7cae4-b4ac-ee54-f553-d8dc5c417ffe.png" alt="Mozilla" width="200" height="82" /></strong></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5 PM - until<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
+<p><strong>GET /greenville</strong></p>
+<p>We've heard often that REST Fest attendees love Greenville, but that they don't get to see much of it. This year, we're giving all the tired hack-day'ers the chance to wander Greenville, SC. It's changed quite a bit since you were last here--even if you were here last year!</p>
+</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+</tbody>
+</table>
+			</div>
+	<div id="dditem_127" class="item html 26">
+		<a id="ddlink_127"></a>
+		<h3 class="ddheader">Friday - Stack Demo Day & Main Event</h3>
+
+
+<p>REST and Hypermedia APIs are made up of many moving parts, and often those get overlooked or undervalued. We wanted to give developers and API designers the chance to pitch and explain their approaches.</p>
+<table style="width: 95%;" border="0">
+<tbody>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">8:00-9:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Check-in &amp; Coffee</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; width: 200px; text-align: center;">&#160;<br /></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">9:00-12:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">Demos of HTTP clients, servers, formats, etc.<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><a href="https://github.com/RESTFest/2014-Greenville/wiki/Stack-Day">Various Attendees</a><br /></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">12:00-1:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">Lunch<strong>&#160;</strong><strong><br /></strong></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><img src="/media/photos/608b8a13-2dd6-8344-dd53-295486fba321.png" alt="Basho" width="200" height="72" />&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">1:00-1:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><em>TBD</em></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><br /></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">1:30-4:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><strong>Five-in-Five Talks</strong> (about 15)<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br /></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">4:30-6:30</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><em>Dinner Break - wander Main St.</em></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">6:30 PM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><em>Coffee Bar opens!</em><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><img src="/media/photos/5afc9b2b-7b88-1d14-e14d-9eadb8681444.png" alt="MuleSoft" width="200" height="65" /><br /></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">&#160;</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><strong>The Main Event Begins</strong></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">6:30-7:00</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">Additional Check-in Time</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><a href="https://github.com/RESTFest/2013-greenville/wiki/Brian%20Sletten"></a></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">7:00-7:30</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">Opening Remarks</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><a href="https://github.com/RESTFest/2013-greenville/wiki/Brian%20Sletten"></a></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">7:30-8:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">
+<p><strong>Keynote - <a href="/keynote">HTTP: The Good Parts<br /></a></strong></p>
+<p>REST demands we think about resources, representations, and rich  interactions; however, it's easy to forget the substrate upon which our  beautiful hypermedia APIs "rest". HTTP has lots of interesting and  powerful ways to enhance interaction and efficiency that most  applications leave untapped because they focus so much on the act of  processing a request, rather than the properties of the resource being  requested. Let's look more closely at those HTTP features and then see  how you can tap into them more declaratively with <a href="https://github.com/basho/webmachine/wiki/Overview" target="_blank">Webmachine</a>.</p>
+</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><a href="/speakers">Sean Cribbs</a></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">8:30-????</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">Hack Room Pitches &amp; Hacking<strong>&#160;</strong></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">8:30-????</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">Table top games &amp; Indie Film</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">&#160;</td>
+</tr>
+</tbody>
+</table>
+			</div>
+	<div id="dditem_128" class="item html 5">
+		<a id="ddlink_128"></a>
+		<h3 class="ddheader">Saturday - Main Conference</h3>
+
+
+<table style="width: 95%;" border="0">
+<tbody>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8AM-5PM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><em><a href="/schedule/hack_rooms">Hack  Rooms</a> open all day</em></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><em><a href="/schedule/hack_rooms"></a></em></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8:00-8:30</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Morning Coffee</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;<br /></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8:30-9:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><em> </em><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
+<p>&#160;</p>
+<p>&#160;</p>
+</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:30-9:45<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Break</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:45-12:00</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Morning FiveInFive Talks</strong> (about 7)<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">Speakers TBD</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:00-1:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Lunch<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><img style="display: block; margin-left: auto; margin-right: auto;" src="/media/photos/3613b003-98d3-7454-b5c0-c0e29fe8248f.png" alt="modelsolv" width="200" height="33" />&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:00-1:45</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong> </strong><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:45-2:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Break</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:00-3:30</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Afternoon FiveInFive Talks</strong> (about 6)<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">Speakers TBD</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-3:45</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Break</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:45-5:00</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Afternoon FiveInFive Talks</strong> (about 6)<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">Speakers TBD</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:00-5:30</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Closing Remarks<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">7:00 PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
+<p style="text-align: left;"><strong>After Party<br /></strong></p>
+</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;<a href="http://smartbear.com/"><img style="display: block; margin-left: auto; margin-right: auto;" src="/media/photos/f67d21fd-9743-7f54-3149-c37a39c464f6.png" alt="SmartBear" width="200" height="31" /></a></td>
+</tr>
+</tbody>
+</table>
+			</div>
+</div>
+<!-- main ends here -->
