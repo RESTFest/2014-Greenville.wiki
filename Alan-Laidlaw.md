@@ -1,13 +1,9 @@
 <table>
   <tr>
-    <td valign="top" width="20%">
-    </td>
     <td valign="top">
-      <p>
         <ul>
           <li>Developer at <a href="http://www.nc2media.com/">NC2 Media</a></li>
         </ul>
-     </p>
     </td>
     <td valign="top">
       <ul>
