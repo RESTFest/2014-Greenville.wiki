@@ -13,7 +13,7 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8:30AM-5PM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8:30AM-Noon</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
 <p><strong>Hypermedia API Bake Off!</strong></p>
 <p><em>Attendees will bring their best Hypermedia API skills and group-up (or  "cook" solo) to present their best variation on <a href="https://github.com/RESTFest/2014-Greenville/wiki/Hack%20Day">a Todo list spec current in progress on the wiki</a>.</em></p>
@@ -24,6 +24,14 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Lunch</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>&#160;</strong><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong><img src="http://www.restfest.org/media/photos/e4e7cae4-b4ac-ee54-f553-d8dc5c417ffe.png" alt="Mozilla" /></strong></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:00-5PM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
+<p><strong>Hypermedia API Bake Off!</strong></p>
+<p><em>Attendees will bring their best Hypermedia API skills and group-up (or "cook" solo) to present their best variation on <a href="https://github.com/RESTFest/2014-Greenville/wiki/Hack%20Day">a Todo list spec current in progress on the wiki</a>.</em></p>
+</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5 PM - until<br /></td>
