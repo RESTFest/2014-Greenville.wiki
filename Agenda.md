@@ -69,7 +69,7 @@
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">1:00-2:00<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;"><em>Extended Talks</em></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><b>Extended Talks</b></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Select Attendees<br /></td>
 </tr>
 <tr>
@@ -157,9 +157,9 @@
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8:30-9:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><em> </em><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><b>Extended Talks </b><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
-<p>&#160;</p>
+<p>Select Attendees</p>
 <p>&#160;</p>
 </td>
 </tr>
@@ -171,7 +171,8 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:45-12:00</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Morning FiveInFive Talks</strong> (about 7)<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">Speakers TBD</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
+Various Attendees</td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:00-1:00<br /></td>
@@ -185,8 +186,8 @@
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:00-1:45</td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong> </strong><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Extended Talks</strong><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Select Attendees<br /></td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:45-2:00<br /></td>
