@@ -77,7 +77,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">6:30 PM</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><em>Coffee Bar opens!</em><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><img src="/media/photos/5afc9b2b-7b88-1d14-e14d-9eadb8681444.png" alt="MuleSoft" width="200" height="65" /><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><img src="http://www.restfest.org/media/photos/5afc9b2b-7b88-1d14-e14d-9eadb8681444.png" alt="MuleSoft"/><br /></td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">&#160;</td>
