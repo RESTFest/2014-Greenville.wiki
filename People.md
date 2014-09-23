@@ -34,3 +34,5 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Francois Collins](FrancoisCollins)
  1. [Devin Rader](Devin-Rader)
  1. [Lukas Linhart](Lukas-Linhart)
+ 1. [Court Brown](court-brown)
+
