@@ -158,7 +158,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:00-1:00<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Lunch<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><img style="display: block; margin-left: auto; margin-right: auto;" src="/media/photos/3613b003-98d3-7454-b5c0-c0e29fe8248f.png" alt="modelsolv" width="200" height="33" />&#160;</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><img style="display: block; margin-left: auto; margin-right: auto;" src="http://www.restfest.org/media/photos/3613b003-98d3-7454-b5c0-c0e29fe8248f.png" alt="modelsolv"/>&#160;</td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
