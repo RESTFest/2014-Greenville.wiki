@@ -30,3 +30,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Mark Foster](Mark-Foster)
  1. [Adam Magaluk](AdamMagaluk)
  1. [Doug Cone](Doug-Cone)
+ 1. [Lorinda Brandon](lindybrandon)
