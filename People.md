@@ -32,4 +32,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Doug Cone](Doug-Cone)
  1. [Lorinda Brandon](lindybrandon)
  1. [Francois Collins](FrancoisCollins)
- 1. [Devin Rader](DevinRader)
+ 1. [Devin Rader](Devin-Rader)
