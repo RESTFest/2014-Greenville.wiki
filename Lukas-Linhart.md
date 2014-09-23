@@ -24,7 +24,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Missing hypermedia</th>
+    <th valign="top" align="left">MIA</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
