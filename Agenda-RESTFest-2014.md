@@ -57,7 +57,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">12:00-1:00<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">Lunch<strong>&#160;</strong><strong><br /></strong></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><img src="/media/photos/608b8a13-2dd6-8344-dd53-295486fba321.png" alt="Basho" width="200" height="72" />&#160;</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><img src="http://www.restfest.org/media/photos/608b8a13-2dd6-8344-dd53-295486fba321.png" alt="Basho"/>&#160;</td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">1:00-1:30<br /></td>
