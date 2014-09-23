@@ -54,7 +54,7 @@
 <tbody>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">8:00-9:00<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Check-in &amp; Coffee</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" width="300>Check-in &amp; Coffee</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; width: 200px; text-align: center;">&#160;<br /></td>
 </tr>
 <tr>
@@ -142,7 +142,7 @@
 <tbody>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8AM-5PM</td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><em><a href="/schedule/hack_rooms">Hack  Rooms</a> open all day</em></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle" width="300><em><a href="/schedule/hack_rooms">Hack  Rooms</a> open all day</em></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><em><a href="/schedule/hack_rooms"></a></em></td>
 </tr>
 <tr>
