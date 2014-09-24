@@ -49,7 +49,7 @@ distributed hypermedia system. (_Anon_)
 
 #### Irakli Nadreishvili (@inadarei)'s definition:
 
-* REST is an architectural style designed for network-based software systems that prioritizes architectural durability. Durability is achieved through evolvability and adaptability as the top desired properties of the style. To induce these desired properties, REST defines a client-server, stateless, uniform and layered style with a critical design constraint (Hypermedia Constraint) that distinguishes it from most other styles: 
+* REST is an architectural style designed for network-based software systems that prioritizes architectural durability. Durability is achieved through evolvability and adaptability as the top desired properties of the style. To induce these desired properties, REST defines a client-server, stateless, uniform and layered style with a critical design constraint that distinguishes it from most other styles (Hypermedia Constraint): 
 
     > client interacts with the application entirely based on hypermedia controls provided dynamically by the application server(s).
 
