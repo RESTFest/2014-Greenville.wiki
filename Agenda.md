@@ -75,9 +75,15 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">2:00-3:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;"><strong>Five-in-Five Talks - Part I</strong> (about 7)<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Hypermedia with Transit <a href="https://github.com/RESTFest/2014-Greenville/wiki/Larry-Staton-Jr">(Larry Staton Jr.)</a><br />
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">
+<div>
+Hypermedia with Transit <a href="https://github.com/RESTFest/2014-Greenville/wiki/Larry-Staton-Jr">(Larry Staton Jr.)</a>
+</div>
+<div>
 <b>Rob Zazueta</b> - Descriptor Languages and the Real Promised Land of Hypermedia<br />
-Various Attendees<br /></td>
+Various Attendees<br />
+</div>
+</td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-3:45<br /></td>
@@ -87,7 +93,11 @@ Various Attendees<br /></td>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">3:45-5:00<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;"><strong>Five-in-Five Talks - Part II</strong> (about 7)<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br />
+<div>
+<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Steve-Brownlee">Steve Brownlee</a></b> - Making Hypermedia Successful with Developer Tooling
+</div>
+</td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">5:00-6:30</td>
