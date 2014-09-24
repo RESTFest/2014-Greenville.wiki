@@ -75,7 +75,9 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">2:00-3:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;"><strong>Five-in-Five Talks - Part I</strong> (about 7)<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Hypermedia with Transit <a href="https://github.com/RESTFest/2014-Greenville/wiki/Larry-Staton-Jr">(Larry Staton Jr.)</a><br />Various Attendees<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Hypermedia with Transit <a href="https://github.com/RESTFest/2014-Greenville/wiki/Larry-Staton-Jr">(Larry Staton Jr.)</a><br />
+<b>Rob Zazueta</b> - Descriptor Languages and the Real Promised Land of Hypermedia<br />
+Various Attendees<br /></td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-3:45<br /></td>
