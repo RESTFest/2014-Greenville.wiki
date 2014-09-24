@@ -53,4 +53,10 @@ distributed hypermedia system. (_Anon_)
 
     > client interacts with the application entirely based on hypermedia controls provided dynamically by the application server(s).
 
+### Dave Goldberg (@davidgoldberg)'s slightly modified version:
+
+* REST is an architectural style for communicating messages over network-based software systems that prioritizes architectural durability. Durability is achieved through evolvability and adaptability as the top desired properties of the style. To induce these desired properties, REST defines a client-server, stateless, uniform and layered style with a critical design constraint that distinguishes it from most other styles (the Hypermedia Constraint): 
+
+    > client interacts with the application entirely based on hypermedia controls provided dynamically by the application server(s).
+
 ------
