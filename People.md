@@ -38,4 +38,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Court Brown](court-brown)
  1. [Dane King](Dane-King)
  1. [Michael Ottoson](Michael-Ottoson)
-
+ 1. [Tom Brooke](Tom-Brooke)
