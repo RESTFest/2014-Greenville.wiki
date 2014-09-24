@@ -59,4 +59,8 @@ distributed hypermedia system. (_Anon_)
 
     > client interacts with the application entirely based on hypermedia controls provided dynamically by the application server(s).
 
+##### Darrel Miller (@darrel_miller)'s tl;dr version:
+
+* The REST architectural style is defined by a set of architectural constraints that induce the characteristics of evolvability and scalability into distributed applications that respect these constraints.
+
 ------
