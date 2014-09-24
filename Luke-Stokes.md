@@ -27,20 +27,20 @@ When I'm not coding, I enjoy reading, watching movies, playing disc golf or talk
 <table>
   <tr>
     <th valign="top" width="100px">Title</th>
-    <th valign="top" align="left">Not sure yet...</th>
+    <th valign="top" align="left">Where to Hide the Complexity?</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top">Not sure yet...</td>
+    <td valign="top">Middle</td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-Not sure yet...
+Should we have complex messages or complex interpreters? What worked for DNA?
     </td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">Not sure yet...</td>
+    <td valign="top"><a href="https://docs.google.com/presentation/d/1GTesgj2i_AD5684jI6bvpbzehbjgEt7u3QbJEaobz1w/edit?usp=sharing">Google Slides</a></td>
   </tr>
 </table>
