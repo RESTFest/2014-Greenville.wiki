@@ -12,6 +12,13 @@ _NOTE: All this material will be shared as a part of my [RESTFest](http://restfe
 
 ###"I think REST is defined as:"
 * Your definition here (Your name & link)
+* REST is a coordinated set of architectural constraints that attempts to minimize
+latency and network communication while at the same time maximizing the independence
+and scalability of component implementations. This is achieved by placing constraints on
+connector semantics where other styles have focused on component semantics. REST
+enables the caching and reuse of interactions, dynamic substitutability of components, and
+processing of actions by intermediaries, thereby meeting the needs of an Internet-scale
+distributed hypermedia system. (_Anon_)
 * "REST is an architectural style that can be applied to a distributed hypermedia system.
 
     It consists of the following architectural constraints:
