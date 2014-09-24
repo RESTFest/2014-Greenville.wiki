@@ -23,15 +23,11 @@ When I'm not coding, I enjoy reading, watching movies, playing disc golf or talk
   </tr>
 </table>
 
-<h3>Proposed Talks</h3>
+<h3>5 in 5 Talk</h3>
 <table>
   <tr>
     <th valign="top" width="100px">Title</th>
     <th valign="top" align="left">Where to Hide the Complexity?</th>
-  </tr>
-  <tr>
-    <th valign="top">Level</th>
-    <td valign="top">Middle</td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
