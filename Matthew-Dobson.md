@@ -15,3 +15,27 @@
     </td>
   <tr>
 </table>
+
+<h3>Proposed Talks</h3>
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">Zetta: Hypermedia APIs for Devices</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top">[[Stack Day]]</td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top"><p>Zetta is a new open source framework for building large systems within the Internet of Things. Many solutions today employ a pub/sub type model that makes it easy to transfer messages between devices. However, Zetta has taken a different approach. This talk will be a brief demo on how to use Zetta in node.js. Looking at the benefits of modeling devices as state machines, and exposing a hypermedia API for them.</p></td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">For more information check out http://zettajs.org/</td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top"></td>
+  </tr>
+</table>
