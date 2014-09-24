@@ -47,7 +47,7 @@ distributed hypermedia system. (_Anon_)
 * _"Representational state transfer (REST) is an abstraction of the architecture of the World Wide Web; more precisely, REST is an architectural style consisting of a coordinated set of architectural constraints applied to components, connectors, and data elements, within a distributed hypermedia system. REST ignores the details of component implementation and protocol syntax in order to focus on the roles of components, the constraints upon their interaction with other components, and their interpretation of significant data elements."_ [Wikipedia](http://en.wikipedia.org/wiki/Representational_state_transfer)
 * REST: What matters is the URIs in the message body, **not** the URI of the message. (Karl. Not really a definition, but more a way to summarize the common mistake made about "REST" implementations.)
 
-### Irakli Nadreishvili (@inadarei)'s definition:
+#### Irakli Nadreishvili (@inadarei)'s definition:
 
 * REST is an architectural style designed for network-based software systems that prioritizes architectural durability. Durability is achieved through evolvability and adaptability as the top desired properties of the style. To induce these desired properties, REST defines a client-server, stateless, uniform and layered style with a critical design constraint (Hypermedia Constraint) that distinguishes it from most other styles: 
 
