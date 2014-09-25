@@ -187,6 +187,7 @@ Various Attendees<br />
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
 IPFS - The Permanent Web <a href="https://github.com/RESTFest/2014-Greenville/wiki/Joel-Clermont">(Joel Clermont)</a><br />
 What is the IETF, how does it work, and why should I care? (Darrel Miller) <br/>
+RESTful Search API, requirements and approaches (Phil Marsteau)<br/>
 Various Attendees</td>
 </tr>
 <tr>
