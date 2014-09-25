@@ -73,3 +73,8 @@ user items MAY have:
 - dateCreated
 - dateUpdated
 - *userUrl (address of server that accepts "sent to-do items" for this user)*
+
+
+Example Todo API
+
+![](https://ertk8a-ch3302.files.1drv.com/y2pZaxeeQyYvhYA-y3JYH4OoDhbJNuGfd3UqriYk3hsnAjtXO5n9riZjjcWaAikzwNZ87XIjdCpyq7H6GnzBFWgOKKQRF6A8CgLPVeBqsOFc18/TodoAPIExample.png?psid=1)
