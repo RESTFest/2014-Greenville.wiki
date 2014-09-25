@@ -54,12 +54,12 @@ Introducing <a href="https://github.com/hypergroup/hyper-json">hyper+json</a>, a
 <h2>TODO Cook-off code</h2>
 Code:
 <ul>
-<li>UI: https://github.com/hypergroup/hyper-todo-ui</li>
-<li>API: https://github.com/hypergroup/hyper-todo-api</li>
+<li>UI: <a href="https://github.com/hypergroup/hyper-todo-ui">https://github.com/hypergroup/hyper-todo-ui</a></li>
+<li>API: <a href="https://github.com/hypergroup/hyper-todo-api">https://github.com/hypergroup/hyper-todo-api</a></li>
 </ul>
 
 Running server:
 <ul>
 <li>UI: http://hyper-todo.herokuapp.com/</li>
-<li>API: http://hyper-todo-api.herokuapp.com/ or http://hyper-todo.herokuapp.com/api</li>
+<li><API: <a href="http://hyper-todo-api.herokuapp.com/">http://hyper-todo-api.herokuapp.com/</a> or <a href="http://hyper-todo.herokuapp.com/api">http://hyper-todo.herokuapp.com/api</a></li>
 </ul>
