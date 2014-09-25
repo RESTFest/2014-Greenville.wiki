@@ -2,7 +2,7 @@
 
 Todd is a Principal API Architect at Pearson Education in Denver, Colorado. He is the author of [RestExpress](https://github.com/RestExpress/RestExpress/wiki), a lightweight, scalable REST framework for Java (and MongoDB, Cassandra & Redis), which powers many of Pearson's heavily-used APIs, such as Authentication, Authorization, Identity Management, etc. He also runs a tutorial site, [REST API Tutorial](http://www.restapitutorial.com).
 
-Lately, Todd has been messing around with HyperExpress, a media-type agnostic linking library for Java.
+Lately, Todd has been messing around with [HyperExpress](https://github.com/RestExpress/HyperExpress), a media-type agnostic linking library for Java.
 
 **Points of Contact:**
 * [@tfredrich](https://twitter.com/tfredrich)
