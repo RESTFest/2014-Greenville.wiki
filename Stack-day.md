@@ -19,4 +19,3 @@ Example StackDay topics:
 * Cameron Bytheway - [poe-ui](https://github.com/poegroup/poe-ui) : UI toolset for consuming hypermedia APIs
 * Ted Epstein - [RepreZen](http://modelsolv.com/reprezen) : Next-Generation API Design Workbench
 * Matt Dobson - [Zetta](http://zettajs.org) : Generating Hypermedia APIs for Devices
-* Lorinda Brandon - SmartBear : Intro and sneak peek at Ready! API, new API Readiness platform
