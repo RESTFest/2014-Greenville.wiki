@@ -52,25 +52,19 @@
   <table>
     <tr>
       <th valign="top">Title</th>
-
       <th valign="top" align="left">D-Factors: How strong is your data contract?</th>
     </tr>
-
     <tr>
       <th valign="top">Level</th>
-
       <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
     </tr>
-
     <tr>
       <th valign="top">Abstract</th>
-
       <td valign="top">
         <p>Service APIs converse in data. But they vary greatly in how the expectations
         around that data are specified. As a client developer, I need to know and what
         kind of data I can send to your service, and what kind of data I can expect to
         get back.</p>
-
         <p>D-Factors, inspired by Mike Amundsen's H-Factor, are a way to characterize
         your API's data contract across different dimensions. Is it machine-readable? Is
         it technology-specific? Does it only specify a format, like XML or JSON, or does
@@ -79,20 +73,16 @@
         and use the D-Factors as a scorecard to evaluate the data contract.</p>
       </td>
     </tr>
-
     <tr>
       <th valign="top">Supplemental</th>
-
       <td valign="top">
         <ul>
           <li><a href="http://amundsen.com/hypermedia/hfactor//">H Factor</a></li>
         </ul>
       </td>
     </tr>
-
     <tr>
       <th valign="top">Slides</th>
-
       <td valign="top"></td>
     </tr>
   </table>
@@ -100,19 +90,14 @@
   <table>
     <tr>
       <th valign="top">Title</th>
-
       <th valign="top" align="left">A common metamodel for API definition</th>
     </tr>
-
     <tr>
       <th valign="top">Level</th>
-
       <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
     </tr>
-
     <tr>
       <th valign="top">Abstract</th>
-
       <td valign="top">
         <p>API description languages like Swagger, API Blueprint, RAML, and others are
         becoming more essential to the API design process. In the foreseeable future, we
@@ -123,10 +108,8 @@
         constructs that can be easily shared and translated across these formats.</p>
       </td>
     </tr>
-
     <tr>
       <th valign="top">Slides</th>
-
       <td valign="top"></td>
     </tr>
   </table>
