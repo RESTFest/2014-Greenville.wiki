@@ -10,3 +10,4 @@
 
 * **Darrel Miller** - What is the IETF, how does it work, and why should I care?
 
+* **Phil Marsteau** - RESTful Search API, requirements and approaches (5 in 5)
