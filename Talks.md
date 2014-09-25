@@ -1,6 +1,6 @@
-Don't use this page.  Use the Agenda page instead.
+Don't use this page.  Use the [[Agenda page]] instead.
 
-* Add your name and talk title here. *
+
 
 **Friday Afternoon**
 
