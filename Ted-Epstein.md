@@ -3,15 +3,11 @@
       <td valign="top"><img src=
       "http://www.modelsolv.com/wp-content/uploads/2013/09/dsc_9174-1.jpg" width=
       "200" /></td>
-
       <td valign="top">
         <ul>
           <li><a href="http://twitter.com/tedepstein">@tedepstein</a></li>
-
           <li><a href="http//modelsolv.com/blog/">modelsolv.com/blog</a></li>
-
           <li><a href="tel:+19146484824">+1 (914) 648-4824</a></li>
-
           <li><a href=
           "mailto:ted.epstein@modelsolv.com">ted.epstein@modelsolv.com</a></li>
         </ul>
