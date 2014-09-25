@@ -21,18 +21,15 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
+    <th valign="top" align="left">RESTful Search API</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top">
-(<a href="Extended-Talk">Extended Talk</a> or <a href="Five-In-Five">Five-In-Five</a>) 
-    </td>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top">
-    </td>
+    <td valign="top">Search capabilities (or complex query/filtering) is a common requirements when exposing REST APIs. I will review typical requirements and a couple of known approaches, then open up for new ideas/approaches I wouldn't be aware of.</td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
