@@ -41,3 +41,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Tom Brooke](Tom-Brooke)
  1. [Ted Epstein](Ted-Epstein)
  1. [David Heath](David-Heath)
+ 1. [Todd Fredrich](Todd-Fredrich)
