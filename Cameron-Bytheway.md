@@ -60,6 +60,6 @@ Code:
 
 Running server:
 <ul>
-<li>UI: http://hyper-todo.herokuapp.com/</li>
-<li><API: <a href="http://hyper-todo-api.herokuapp.com/">http://hyper-todo-api.herokuapp.com/</a> or <a href="http://hyper-todo.herokuapp.com/api">http://hyper-todo.herokuapp.com/api</a></li>
+<li>UI: <a href="http://hyper-todo.herokuapp.com/">http://hyper-todo.herokuapp.com/</a></li>
+<li>API: <a href="http://hyper-todo-api.herokuapp.com/">http://hyper-todo-api.herokuapp.com/</a> or <a href="http://hyper-todo.herokuapp.com/api">http://hyper-todo.herokuapp.com/api</a></li>
 </ul>
