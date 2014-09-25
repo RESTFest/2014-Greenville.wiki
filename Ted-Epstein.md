@@ -25,23 +25,17 @@
   and Data Modeling Zone.</p>
 
   <h3>Proposed Talks</h3><a name="rest" id="rest"></a>
-
   <table>
     <tr>
       <th valign="top">Title</th>
-
       <th valign="top" align="left">RepreZen : Next-Generation API Design Workbench</th>
     </tr>
-
     <tr>
       <th valign="top">Level</th>
-
       <td valign="top"><a href="Extended-Talk">Extended Talk</a></td>
     </tr>
-
     <tr>
       <th valign="top">Abstract</th>
-
       <td valign="top">
         <p><a href="http://modelsolv.com/reprezen">RepreZen</a> is an API Design
         Workbench built on the Eclipse platform. We'll show how RepreZen integrates API
@@ -49,10 +43,8 @@
         on shared data definitions.</p>
       </td>
     </tr>
-
     <tr>
       <th valign="top">Slides</th>
-
       <td valign="top"></td>
     </tr>
   </table>
