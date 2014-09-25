@@ -16,12 +16,19 @@
 <p>Ted Epstein, Founder & CEO of 
 <a href="http://ModelSolv/" title="ModelSolv">ModelSolv</a>, has over 20 years of experience in commercial and enterprise software development, and has been working on model-oriented solutions for API design and large-scale software integration since 2006.  ModelSolv is a software provider and consultancy providing innovative technologies and solutions in APIs, data integration and SOA governance.  Ted is co-organizer of the API-Craft NYC Meetup and has presented on API design and SOA integration at conferences including QCon, EclipseCon, API-Craft, and Data Modeling Zone.</p>
 
+
+Some possible topics for discussion:
+ * A common metamodel for API definition
+ * Graphical notation for API design
+ * Expanding Richardson's Level 3 to describe distinct sub-levels of hypermedia maturity
+
+
 <h3>Proposed Talks</h3>
 <a name="rest"></a> 
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Is there a sufficiently stable definition of REST?</th>
+    <th valign="top" align="left">A common metamodel for API definition</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -31,34 +38,8 @@
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-      This question was posed on the APPS-DISCUSS list recently. 
-      I think it's a good question. While some would simply answer "No", I think we can do better.
-      REST is a style, not a spec but I think it can still be defined sufficiently. And a stable
-      definition could go a long way toward helping everyone understand each other just a bit better.
+API description languages like Swagger, API Blueprint, RAML, and others are becoming more essential to the API design process.  In the foreseeable future, we probably won't see one clear winner.  That's probably good, because there's a lot of room for innovation in this area. But it means that tooling, libraries and utilities designed to produce or consume one of these formats won't work with others.  I propose that we work towards a common core of API description constructs that can be easily shared and translated across these formats.
       </p>
-      <p>
-      I think a useful definition will incorporate bits of Fielding's dissertation plus some of his 
-      commentary and blog postings, all within a framework similar to that used to define other 
-      styles such as "Impressionism", "Swedish Modern", and "Gothic."
-      </p>
-      <p>
-      Let's see if we can come up with something useful at RESTFest!
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <th valign="top">Supplemental</th>
-    <td valign="top">
-      <ul>
-        <li><a href="http://www.ietf.org/mail-archive/web/apps-discuss/current/msg12970.html">Is there a sufficiently stable definition of REST?</a> (APPS-DISCUSS Thread)</li>
-        <li><a href="http://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm">Architectural Styles and
-the Design of Network-based Software Architectures</a> (Fielding's Disseration)</li>
-        <li><a href="http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven">REST APIs must be hypertext-driven</a> (Fielding blog post)</li>
-        <li><a href="http://en.wikipedia.org/wiki/Representational_state_transfer">REST</a> (Wikipedia)</li>
-        <li><a href="http://en.wikipedia.org/wiki/Impressionism">Impressionism</a> (Wikipedia)</li>
-        <li><a href="http://www.rfc-editor.org/rfc/rfc3233.txt">Defining the IETF</a> (an example)</li>
-        <li><a href="REST-Definitions"><b>Add Your REST Definition HERE</b></a></li>
-      </ul>
     </td>
   </tr>
   <tr>
