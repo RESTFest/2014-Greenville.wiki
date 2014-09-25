@@ -16,16 +16,36 @@
 <p>Ted Epstein, Founder & CEO of 
 <a href="http://ModelSolv/" title="ModelSolv">ModelSolv</a>, has over 20 years of experience in commercial and enterprise software development, and has been working on model-oriented solutions for API design and large-scale software integration since 2006.  ModelSolv is a software provider and consultancy providing innovative technologies and solutions in APIs, data integration and SOA governance.  Ted is co-organizer of the API-Craft NYC Meetup and has presented on API design and SOA integration at conferences including QCon, EclipseCon, API-Craft, and Data Modeling Zone.</p>
 
-
-Some possible topics for discussion:
- * A common metamodel for API definition
- * Graphical notation for API design
- * Expanding Richardson's Level 3 to describe distinct sub-levels of hypermedia maturity
-
-
 <h3>Proposed Talks</h3>
 <a name="rest"></a> 
 <table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">D-Factors:  How strong is your data contract?</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+<p>
+Service APIs converse in data.  But they vary greatly in how the expectations around that data are specified.  As a client developer, I need to know and what kind of data I can send to your service, and what kind of data I can expect to get back.
+</p>
+<p>
+D-Factors, inspired by Mike Amundsen's H-Factor, are a way to characterize your API's data contract across different dimensions.  Is it machine-readable?  Is it technology-specific?  Does it only specify a format, like XML or JSON, or does it include domain-specific business data types?  Are these types private to your system, or standardized at some level?  We'll look at some concrete API examples, and use the D-Factors as a scorecard to evaluate the data contract.
+</p>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+      <ul>
+        <li><a href="http://amundsen.com/hypermedia/hfactor//">H Factor</a></li>
+      </ul>
+    </td>
+  </tr>
   <tr>
     <th valign="top">Title</th>
     <th valign="top" align="left">A common metamodel for API definition</th>
@@ -47,100 +67,3 @@ API description languages like Swagger, API Blueprint, RAML, and others are beco
     <td valign="top"></td>
   </tr>
 </table>
-<a name="open-data"></a> 
-<table>
-  <tr>
-    <th valign="top">Title</th>
-    <th valign="top" align="left">It's not Open Data unless it's Usable Data</th>
-  </tr>
-  <tr>
-    <th valign="top">Level</th>
-    <td valign="top"><a href="Extended-Talk">Extended Talk</a> </td>
-  </tr>
-  <tr>
-    <th valign="top">Abstract</th>
-    <td valign="top">
-      Publishing Open Data is an important goal. However, simply dumping read-only data sets
-      onto the Web is not enough. Until people know what the data is about and how they can
-      manipulate the data to discover things, the data is not really open at all. This talk
-      covers some ideas on what usable data might look like, how we (as humans) discover
-      usability, and how data providers can create APIs and data services that meet common
-      discover-ability and usability expectations in order to offer truly Usable Data.
-    </td>
-  </tr>
-  <tr>
-    <th valign="top">Supplemental</th>
-    <td valign="top">
-      <ul>
-        <li><a href="http://opendefinition.org/od/">Open Definition</a></li>
-        <li><a href="http://en.wikipedia.org/wiki/Usability">Usability</a> (Wikipedia)</li>
-        <li><a href="http://en.wikipedia.org/wiki/Data">Data</a> (Wikipedia)</li>
-        <li><a href="http://en.wikipedia.org/wiki/Mental_model">Mental Model</a> (Wikipedia)</li>
-        <li><a href="http://en.wikipedia.org/wiki/Information_theory">Information Theory</a> (Wikipedia)</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <th valign="top">Slides</th>
-    <td valign="top"></td>
-  </tr>
-</table>
-<a name="tools"></a> 
-<table>
-  <tr>
-    <th valign="top">Title</th>
-    <th valign="top" align="left">The Tools I Want</th>
-  </tr>
-  <tr>
-    <th valign="top">Level</th>
-    <td valign="top">
-<a href="Five-In-Five">Five-In-Five</a> 
-    </td>
-  </tr>
-  <tr>
-    <th valign="top">Abstract</th>
-    <td valign="top">
-Tooling for REST/Hypermedia design and implementation is pretty paltry. In this
-short talk I'll rant about how annoyed I get when trying to implement a REST-based
-API design and what I would like to see in the way of tooling in order by make my
-life, as a developer/architect, better. The good news is some people seem to be
-working on this problem -- and I'll talk about them. The bad news is I think not
-enough attention is paid to developer experience for REST/Hypermedia and I'll 
-make some suggestions on what can be done about it.
-    </td>
-  </tr>
-  <tr>
-    <th valign="top">Supplemental</th>
-    <td valign="top">
-    </td>
-  </tr>
-  <tr>
-    <th valign="top">Slides</th>
-    <td valign="top">
-   </td>
-  </tr>
-</table>
-<!--
-<table>
-  <tr>
-    <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
-  </tr>
-  <tr>
-    <th valign="top">Level</th>
-    <td valign="top"></td>
-  </tr>
-  <tr>
-    <th valign="top">Abstract</th>
-    <td valign="top"></td>
-  </tr>
-  <tr>
-    <th valign="top">Supplemental</th>
-    <td valign="top"></td>
-  </tr>
-  <tr>
-    <th valign="top">Slides</th>
-    <td valign="top"></td>
-  </tr>
-</table>
--->
