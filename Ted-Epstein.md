@@ -36,8 +36,7 @@ Service APIs converse in data.  But they vary greatly in how the expectations ar
 <p>
 D-Factors, inspired by Mike Amundsen's H-Factor, are a way to characterize your API's data contract across different dimensions.  Is it machine-readable?  Is it technology-specific?  Does it only specify a format, like XML or JSON, or does it include domain-specific business data types?  Are these types private to your system, or standardized at some level?  We'll look at some concrete API examples, and use the D-Factors as a scorecard to evaluate the data contract.
 </p>
-    </td>
-  </tr>
+</tr>
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
@@ -45,6 +44,10 @@ D-Factors, inspired by Mike Amundsen's H-Factor, are a way to characterize your 
         <li><a href="http://amundsen.com/hypermedia/hfactor//">H Factor</a></li>
       </ul>
     </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top"></td>
   </tr>
 </table>
 <table>
