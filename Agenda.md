@@ -99,7 +99,7 @@ Various Attendees<br />
 <div>
 <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Steve-Brownlee">Steve Brownlee</a></b> - Making Hypermedia Successful with Developer Tooling
 </div>
-Todd Fredrich - HyperExpress
+<strong>Todd Fredrich</strong> - HyperExpress
 </td>
 </tr>
 <tr>
