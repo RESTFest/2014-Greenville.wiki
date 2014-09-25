@@ -1,4 +1,4 @@
-<img src="http://www.modelsolv.com/wp-content/uploads/2013/09/dsc_9174-1.jpg" />
+<img src="http://www.modelsolv.com/wp-content/uploads/2013/09/dsc_9174-1.jpg" width=50 />
 <table>
   <tr>
     <td valign="top">
