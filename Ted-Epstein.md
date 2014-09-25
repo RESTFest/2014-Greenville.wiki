@@ -34,6 +34,7 @@
 <p>
 <a href="http://modelsolv.com/reprezen>RepreZen</a> is an API Design Workbench built on the Eclipse platform.  We'll show how RepreZen integrates API description, documentation, visualization, code gen and mocking, with an emphasis on shared data definitions.
 </p>
+    </td>
 </tr>
   <tr>
     <th valign="top">Slides</th>
