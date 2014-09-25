@@ -46,6 +46,8 @@ D-Factors, inspired by Mike Amundsen's H-Factor, are a way to characterize your 
       </ul>
     </td>
   </tr>
+</table>
+<table>
   <tr>
     <th valign="top">Title</th>
     <th valign="top" align="left">A common metamodel for API definition</th>
