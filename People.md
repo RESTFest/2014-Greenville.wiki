@@ -44,3 +44,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Todd Fredrich](Todd-Fredrich)
  1. [Jay Fielding](Jay-Fielding)
  1. [Cameron Esdaile](Cameron-Esdaile)
+ 1. [Shelby Switzer](Shelby-Switzer)
