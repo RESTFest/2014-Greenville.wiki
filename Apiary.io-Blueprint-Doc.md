@@ -1,4 +1,3 @@
-```
 FORMAT: 1A
 
 # RestFest2014 Todo
@@ -247,4 +246,3 @@ A todos
 
 ### remove [DELETE]
 + Response 204
-```
