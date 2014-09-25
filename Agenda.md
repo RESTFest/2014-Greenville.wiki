@@ -81,6 +81,7 @@ Hypermedia with Transit <a href="https://github.com/RESTFest/2014-Greenville/wik
 </div>
 <div>
 <b>Rob Zazueta</b> - Descriptor Languages and the Real Promised Land of Hypermedia<br />
+<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/lindybrandon">Lorinda Brandon</b> - The evolution of API Strategy: managing change without disruption<br />
 Various Attendees<br />
 </div>
 </td>
