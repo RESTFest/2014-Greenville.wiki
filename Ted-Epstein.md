@@ -1,8 +1,6 @@
+     <img src="http://www.modelsolv.com/wp-content/uploads/2013/09/dsc_9174-1.jpg" />
 <table>
   <tr>
-    <td valign="top" width="20%">
-     <img src="http://www.modelsolv.com/wp-content/uploads/2013/09/dsc_9174-1.jpg" />
-    </td>
     <td valign="top">
       <p>Ted Epstein, Founder & CEO of 
 <a href="http://ModelSolv/" title="ModelSolv">ModelSolv</a>, has over 20 years of experience in commercial and enterprise software development, and has been working on model-oriented solutions for API design and large-scale software integration since 2006.  ModelSolv is a software provider and consultancy providing innovative technologies and solutions in APIs, data integration and SOA governance.  Ted is co-organizer of the API-Craft NYC Meetup and has presented on API design and SOA integration at conferences including QCon, EclipseCon, API-Craft, and Data Modeling Zone.</p>
