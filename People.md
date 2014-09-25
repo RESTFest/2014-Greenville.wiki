@@ -40,3 +40,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Michael Ottoson](Michael-Ottoson)
  1. [Tom Brooke](Tom-Brooke)
  1. [Ted Epstein](Ted-Epstein)
+ 1. [David Heath](David-Heath)
