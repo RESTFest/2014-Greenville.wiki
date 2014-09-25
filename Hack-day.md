@@ -13,4 +13,4 @@ Attendees will bring their best Hypermedia API skills and group-up (or "cook" so
 ### Other Pages
  * [ToDo API Spec](to-do-spec)
  * [ToDo API ALPS Document](https://gist.github.com/mamund/0273c7b652a97baaedb2)
- * [InProgress Apiary.io Blueprint Document](apiary.io-blueprint)
+ * [Apiary.io Blueprint Document](http://docs.restfest2014.apiary.io/)
