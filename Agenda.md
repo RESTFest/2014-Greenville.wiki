@@ -85,7 +85,7 @@
 <li><b>Luke Stokes</b> - Where to Hide the Complexity?</li>
 <li><b><a href="https://github.com/RESTFest/2014-Greenville/wiki/dave-nolan">Dave Nolan</b> - FOREST in the IOT</li>
 <li><b>Tom Brooke</b> - Data Privacy and Consent Receipt</li>
-<li><a href="https://github.com/RESTFest/2014-Greenville/wiki/Doug-Cone">Doug Cone</a> - RESTful Home Automation</li>
+<li><strike><a href="https://github.com/RESTFest/2014-Greenville/wiki/Doug-Cone">Doug Cone</a> - RESTful Home Automation</strike></li>
 </div>
 </td>
 </tr>
