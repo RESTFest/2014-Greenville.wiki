@@ -78,15 +78,14 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;"><strong>Five-in-Five Talks - Part I</strong> (about 7)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">
 <div>
-Hypermedia with Transit <a href="https://github.com/RESTFest/2014-Greenville/wiki/Larry-Staton-Jr">(Larry Staton Jr.)</a>
-</div>
-<div>
-<b>Rob Zazueta</b> - Descriptor Languages and the Real Promised Land of Hypermedia<br />
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/lindybrandon">Lorinda Brandon</b> - The evolution of API Strategy: managing change without disruption<br />
-<b>Luke Stokes</b> - Where to Hide the Complexity?<br />
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/dave-nolan">Dave Nolan</b> - FOREST in the IOT<br />
-<b>Tom Brooke</b> - Data Privacy and Consent Receipt<br />
-<b>Various Attendees<br />
+
+<ul><li>Hypermedia with Transit <a href="https://github.com/RESTFest/2014-Greenville/wiki/Larry-Staton-Jr">(Larry Staton Jr.)</a></li>
+<li><b>Rob Zazueta</b> - Descriptor Languages and the Real Promised Land of Hypermedia</li>
+<li><b><a href="https://github.com/RESTFest/2014-Greenville/wiki/lindybrandon">Lorinda Brandon</b> - The evolution of API Strategy: managing change without disruption</li>
+<li><b>Luke Stokes</b> - Where to Hide the Complexity?</li>
+<li><b><a href="https://github.com/RESTFest/2014-Greenville/wiki/dave-nolan">Dave Nolan</b> - FOREST in the IOT</li>
+<li><b>Tom Brooke</b> - Data Privacy and Consent Receipt</li>
+<li><a href="https://github.com/RESTFest/2014-Greenville/wiki/Doug-Cone">Doug Cone</a> - RESTful Home Automation</li>
 </div>
 </td>
 </tr>
