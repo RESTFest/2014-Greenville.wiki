@@ -228,6 +228,9 @@ Various Attendees</td>
  <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Ted-Epstein">Ted Epstein - </a></b><br/>
  D-Factors: How strong is your data contract?
  </div>
+<div>
+<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Manoj-Agarwal">Manoj Agarwal</a></b> - Enabling CORS (Cross-Origin Resource Sharing) for a REST API
+</div>
 </td>
 </tr>
 <tr>
