@@ -41,6 +41,8 @@ REST demands we think about resources, representations, and rich interactions; h
       <ul><li>HTTP History: <a href="http://www.w3.org/Protocols/HTTP/AsImplemented.html">0.9</a>,
               <a href="http://www.w3.org/Protocols/HTTP/HTTP2.html">"Basic"</a>, <a href="http://tools.ietf.org/html/rfc1945">1.0</a>, 1.1 <a href="http://tools.ietf.org/html/rfc2068">proposed</a> <a href="http://tools.ietf.org/html/rfc2616">standard</a> <a href="http://tools.ietf.org/html/rfc7230">revised</a></li>
        <li><a href="http://vimeo.com/20781278">Hypermedia APIs</a> talk by <a href="https://twitter.com/jon_moore">Jon Moore</a></li>
+       <li><a href="http://seancribbs.com/tech/2012/01/16/webmachine-vs-grape/">Polemic</a> about protocols and FSMs, HTTP, DSLs</li>
+       <li>Webmachine: <a href="https://github.com/basho/webmachine/wiki">Documentation</a>, <a href="https://github.com/basho/webmachine">in Erlang</a>, <a href="https://github.com/seancribbs/webmachine-ruby">in Ruby</a>, <a href="https://github.com/coderoshi/webmachine-nodejs">in Node.js</a></li>
       </ul>
     </td>
   </tr>
