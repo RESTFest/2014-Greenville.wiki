@@ -1,7 +1,13 @@
 ##Welcome to the 2014-greenville wiki!
 
+#### Warning! Saturday Komen 5k in Downtown Greenville
+This Saturday the Komen race for the Cure runs through downtown Greenville. About 5k runners! Parking will be a nightmare. Those driving into town should form car pools and expect slow traffic and parking far from the venue.
+
+Here's a map of the race course:
+http://www.wyff4.com/news/greenville-goes-pink-for-komen-race-for-the-cure/28260602
+
 <table>
-<tr>m
+<tr>
 <td valign="top">
   <p>
     <a href="http://restfest.org">REST Fest</a> is an unconference developed by 
