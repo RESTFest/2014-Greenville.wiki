@@ -38,6 +38,10 @@ REST demands we think about resources, representations, and rich interactions; h
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
+      <ul><li>HTTP History: <a href="http://www.w3.org/Protocols/HTTP/AsImplemented.html">0.9</a>,
+              <a href="http://www.w3.org/Protocols/HTTP/HTTP2.html">"Basic"</a>, <a href="http://tools.ietf.org/html/rfc1945">1.0</a>, 1.1 <a href="http://tools.ietf.org/html/rfc2068">proposed</a> <a href="http://tools.ietf.org/html/rfc2616">standard</a> <a href="http://tools.ietf.org/html/rfc7230">revised</a></li>
+       <li><a href="http://vimeo.com/20781278">Hypermedia APIs</a> talk by <a href="https://twitter.com/jon_moore">Jon Moore</a></li>
+      </ul>
     </td>
   </tr>
   <tr>
