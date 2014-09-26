@@ -5,7 +5,9 @@ Five-in-Five Talk
 
 *Introducing HyperExpress* - Hypermedia-Agnostic (almost) Linking in Java
 
-[Slides Here](https://github.com/tfredrich/RESTFest/blob/master/2014/HyperExpress%20-%205%20in%205.pdf?raw=true)
+[Slides Here (pdf)](https://github.com/tfredrich/RESTFest/blob/master/2014/HyperExpress%20-%205%20in%205.pdf?raw=true)
+
+https://raw.githubusercontent.com/tfredrich/RESTFest/master/2014/HyperExpress%20Component%20Overview.png
 
 Bio
 ===
