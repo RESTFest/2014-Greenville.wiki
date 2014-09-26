@@ -112,6 +112,9 @@ Hypermedia with Transit <a href="https://github.com/RESTFest/2014-Greenville/wik
 <div>
 <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/mark-foster">Mark Foster</a></b> - A few thoughts on API constraints
 </div>
+<div>
+<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/eric-oestrich">Eric Oestrich</a></b> - Showing off RspecApiDocumentation
+</div>
 </td>
 </tr>
 <tr>
