@@ -63,4 +63,6 @@ distributed hypermedia system. (_Anon_)
 
 * The REST architectural style is defined by a set of architectural constraints that induce the characteristics of evolvability and scalability into distributed applications that respect these constraints.
 
+* REST (REpresentational State Transfer) is the name given to an architectural style for networked software. The REST architectural style was first identified by Roy Fielding and is documented in his dissertation[Architectural Styles and the Design of Network-based Software Architectures]. The same term ("REST") and related terms ("RESTful", "Pragmatic REST", "High REST/Low REST" and others) can also be used to refer to a varying collection of design patterns for implementing services on the web over HTTP. Fielding addresses this discrepancy in the use of the term "REST" in his 2008 blog post, "REST APIs must be hypertext-driven." (Mike Amundsen)
+
 ------
