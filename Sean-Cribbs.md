@@ -43,6 +43,8 @@ REST demands we think about resources, representations, and rich interactions; h
        <li><a href="http://vimeo.com/20781278">Hypermedia APIs</a> talk by <a href="https://twitter.com/jon_moore">Jon Moore</a></li>
        <li><a href="http://seancribbs.com/tech/2012/01/16/webmachine-vs-grape/">Polemic</a> about protocols and FSMs, HTTP, DSLs</li>
        <li>Webmachine: <a href="https://github.com/basho/webmachine/wiki">Documentation</a>, <a href="https://github.com/basho/webmachine">in Erlang</a>, <a href="https://github.com/seancribbs/webmachine-ruby">in Ruby</a>, <a href="https://github.com/coderoshi/webmachine-nodejs">in Node.js</a></li>
+       <li><a href="https://github.com/for-GET">for-GET project</a> :: <a href="https://github.com/for-GET/http-decision-diagram">v4 diagram</a>, <a href="https://github.com/for-GET/know-your-http-well">HTTP Docs/RFCs/proposals</a></li>
+       <li><a href="https://tools.ietf.org/wg/httpbis/">HTTPbis</a> working group on IETF</li>
       </ul>
     </td>
   </tr>
