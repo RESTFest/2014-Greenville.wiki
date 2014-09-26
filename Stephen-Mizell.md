@@ -47,6 +47,7 @@ I'd like to speak about work being done on <a href="https://github.com/the-hyper
   <tr>
     <th valign="top">Slides</th>
     <td valign="top">
+      <a href="https://docs.google.com/presentation/d/1C-JiC5FQYz-N4aPFtcu-pochufi-HfwZqzuWHPqDBoE/edit?usp=sharing">Slides</a>
    </td>
   </tr>
 </table>
