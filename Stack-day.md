@@ -13,8 +13,8 @@ Example StackDay topics:
  * "Here's a cool demo!"
 
 ### This Year's StackDay Talks:
+* Mike Amundsen - "Is there a sufficiently stable definition of REST?"
+* Matt Dobson - [Zetta](http://zettajs.org) : Generating Hypermedia APIs for Devices
 * Rob Zazueta - NARWHL: A Design Framework for Building Adaptable APIs
-* Mike Amundsen - CjExplorer : The generic Collection JSON Client App
 * Darrel Miller - Runscope : Continuous testing and monitoring of hypermedia APIs
 * Ted Epstein - [RepreZen](http://modelsolv.com/reprezen) : Next-Generation API Design Workbench
-* Matt Dobson - [Zetta](http://zettajs.org) : Generating Hypermedia APIs for Devices
