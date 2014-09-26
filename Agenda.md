@@ -82,7 +82,7 @@
 <ul><li>Hypermedia with Transit <a href="https://github.com/RESTFest/2014-Greenville/wiki/Larry-Staton-Jr">(Larry Staton Jr.)</a></li>
 <li><b><a href="https://github.com/RESTFest/2014-Greenville/wiki/lindybrandon">Lorinda Brandon</b> - The evolution of API Strategy: managing change without disruption</li>
 <li><b>Luke Stokes</b> - Where to Hide the Complexity?</li>
-<li><b><a href="https://github.com/RESTFest/2014-Greenville/wiki/dave-nolan">Dave Nolan</b> - FOREST in the IOT</li>
+<li><b><a href="http://kapoq.com">Dave Nolan</b> - Falling into the pit of success</li>
 <li><b>Tom Brooke</b> - Data Privacy and Consent Receipt</li>
 <li><strike><a href="https://github.com/RESTFest/2014-Greenville/wiki/Doug-Cone">Doug Cone</a> - RESTful Home Automation</strike></li>
 <li><b>Josh Wingstrom</b> - Hypermedia Clients and Protocols</li>
