@@ -84,8 +84,8 @@ Hypermedia with Transit <a href="https://github.com/RESTFest/2014-Greenville/wik
 <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/lindybrandon">Lorinda Brandon</b> - The evolution of API Strategy: managing change without disruption<br />
 <b>Luke Stokes</b> - Where to Hide the Complexity?<br />
 <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/dave-nolan">Dave Nolan</b> - FOREST in the IOT<br />
-<b>Tom Brooke</b> - Data Privacy and Consent Receipt< br />
-Various Attendees<br />
+<b>Tom Brooke</b> - Data Privacy and Consent Receipt<br />
+<b>Various Attendees<br />
 </div>
 </td>
 </tr>
