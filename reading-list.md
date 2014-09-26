@@ -5,8 +5,15 @@ We started sharing books and other readings with each other during the Friday se
  * [In Search of Certainty, Mark Burgess](http://markburgess.org/certainty.html)
  * [Notes on Synthesis of Form]()
  * [Intertwingled, Peter Morville]()
- ** Tons of book suggestions in the appendix
+   * Tons of book suggestions in the appendix
  * [AntiFragile]()
+ * [The Checklist Manifesto]()
+
+## Articles
+ * [Hypertext as a Agent of Change](http://aworkinglibrary.com/writing/hypertext-as-an-agent-of-change/)
  
+## Video List
+ * [Mike's keynote at APIStrat](https://www.youtube.com/watch?v=GOjESChb0sU)
+ * [Simon Wardley's keynote](https://www.youtube.com/watch?v=NnFeIt-uaEc)
 ---
 Extra Credit: [Steve Klabnik's Hypermedia Reading List](http://blog.steveklabnik.com/posts/2012-02-27-hypermedia-api-reading-list)
