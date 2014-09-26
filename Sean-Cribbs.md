@@ -50,7 +50,7 @@ REST demands we think about resources, representations, and rich interactions; h
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">
+    <td valign="top"><a href="https://speakerdeck.com/seancribbs/http-the-good-parts">on SpeakerDeck</a> (public after the talk)
    </td>
   </tr>
 </table>
