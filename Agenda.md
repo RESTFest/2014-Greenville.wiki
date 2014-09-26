@@ -98,7 +98,7 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;"><strong>Five-in-Five Talks - Part II</strong> (about 7)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br />
 <div>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Steve-Brownlee">Steve Brownlee</a></b> - Making Hypermedia Successful with Developer Tooling
+<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Steve-Brownlee">Steve Brownlee</a></b> - Mountaintop Removal
 </div>
 <strong>Todd Fredrich</strong> - HyperExpress
 <div>
