@@ -106,6 +106,9 @@ Hypermedia with Transit <a href="https://github.com/RESTFest/2014-Greenville/wik
 <div>
 <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Manoj-Agarwal">Manoj Agarwal</a></b> - Enabling CORS (Cross-Origin Resource Sharing) for a REST API
 </div>
+<div>
+<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Todd-Grooms">Todd Grooms</a></b> - SirenKit for iOS
+</div>
 </td>
 </tr>
 <tr>
