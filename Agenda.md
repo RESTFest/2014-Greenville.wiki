@@ -16,7 +16,8 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8:30AM-Noon</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
 <p><strong>Hypermedia API Bake Off!</strong></p>
-<p><em>Attendees will bring their best Hypermedia A`014-Greenville/wiki/Hack%20Day">a Todo list spec current in progress on the wiki</a>.</em></p>
+<p><em>Attendees will bring their best Hypermedia API skills and group-up (or  "cook" solo) to present their best variation on <a href="https://github.com/RESTFest/2014-Greenville/wiki/Hack%20Day">a Todo list spec current in progress on the wiki</a>
+.</em></p>
 </td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
