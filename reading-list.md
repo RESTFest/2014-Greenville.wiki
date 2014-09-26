@@ -8,6 +8,8 @@ We started sharing books and other readings with each other during the Friday se
    * Tons of book suggestions in the appendix
  * [AntiFragile]()
  * [The Checklist Manifesto]()
+ * [City Water, City Life]()
+ * [Superintelligence]()
 
 ## Articles
  * [Hypertext as a Agent of Change](http://aworkinglibrary.com/writing/hypertext-as-an-agent-of-change/)
