@@ -6,7 +6,7 @@ Senior iOS Developer at [Lonely Planet](lonelyplanet.com)
 [groomsy](https://github.com/groomsy)
 
 ## Proposed Talks
-**Title** SirenKit for iOS  
+**Title** [SirenKit for iOS](https://github.com/lonelyplanet/lpm-sirenkit-ios)
 **Level** [Five in Five](Five-In-Five)  
 **Abstract** tbd  
 **Supplemental** tbd  
