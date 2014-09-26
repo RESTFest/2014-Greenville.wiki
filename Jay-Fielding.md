@@ -1,1 +1,1 @@
-I'm a Solutions Consultant with MuleSoft.  In that role, I have the privilege of working with on API initiatives with companies all over the US in various industries.  I'm a huge fan of RAML.org for documenting and designing APIs.    
+I'm a Solutions Consultant with MuleSoft.  In that role, I have the privilege of working on API initiatives with companies all over the US in various industries.  I'm a huge fan of RAML.org for documenting and designing APIs.    
