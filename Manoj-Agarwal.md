@@ -41,31 +41,6 @@ I want to talk about Cross-origin resource sharing (CORS), and how it works from
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">
-   </td>
+    <td valign="top"><a href="https://docs.google.com/presentation/d/1lfhcwSBxSPYGCEmKU9fVAeze-TRJyopDUOAqBLJ5xBU">CORS</a></td>
   </tr>
 </table>
-<!--
-<table>
-  <tr>
-    <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
-  </tr>
-  <tr>
-    <th valign="top">Level</th>
-    <td valign="top"></td>
-  </tr>
-  <tr>
-    <th valign="top">Abstract</th>
-    <td valign="top"></td>
-  </tr>
-  <tr>
-    <th valign="top">Supplemental</th>
-    <td valign="top"></td>
-  </tr>
-  <tr>
-    <th valign="top">Slides</th>
-    <td valign="top">https://docs.google.com/presentation/d/1lfhcwSBxSPYGCEmKU9fVAeze-TRJyopDUOAqBLJ5xBU</td>
-  </tr>
-</table>
--->
