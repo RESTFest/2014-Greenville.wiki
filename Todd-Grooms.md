@@ -1,7 +1,7 @@
 ## Profile
 ![Todd Grooms](https://dl.dropboxusercontent.com/u/749855/Todd_Park_Avatar.png "Todd Grooms")  
-[**Todd Grooms**](toddgrooms.com)  
-Senior iOS Developer at [Lonely Planet](lonelyplanet.com)  
+[**Todd Grooms**](http://toddgrooms.com)  
+Senior iOS Developer at [Lonely Planet](http://lonelyplanet.com)  
 [@toddgrooms](https://twitter.com/toddgrooms)  
 [groomsy](https://github.com/groomsy)
 
