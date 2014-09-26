@@ -80,7 +80,6 @@
 <div>
 
 <ul><li>Hypermedia with Transit <a href="https://github.com/RESTFest/2014-Greenville/wiki/Larry-Staton-Jr">(Larry Staton Jr.)</a></li>
-<li><b>Rob Zazueta</b> - Descriptor Languages and the Real Promised Land of Hypermedia</li>
 <li><b><a href="https://github.com/RESTFest/2014-Greenville/wiki/lindybrandon">Lorinda Brandon</b> - The evolution of API Strategy: managing change without disruption</li>
 <li><b>Luke Stokes</b> - Where to Hide the Complexity?</li>
 <li><b><a href="https://github.com/RESTFest/2014-Greenville/wiki/dave-nolan">Dave Nolan</b> - FOREST in the IOT</li>
@@ -205,6 +204,7 @@ IPFS - The Permanent Web <a href="https://github.com/RESTFest/2014-Greenville/wi
 What is the IETF, how does it work, and why should I care? (Darrel Miller) <br/>
 RESTful Search API, requirements and approaches <a href="https://github.com/RESTFest/2014-Greenville/wiki/Phil-Marsteau">(Phil Marsteau)</a><br/>
 The last line of your API (Devin Rader) <br />
+<b>Rob Zazueta</b> - Descriptor Languages and the Real Promised Land of Hypermedia<br />
 vnd.error format - moving on <a href="https://github.com/RESTFest/2014-Greenville/wiki/Ben-Longden">(Ben Longden)</a><br/>
 Shelby Switzer <br />
 Various Attendees</td>
