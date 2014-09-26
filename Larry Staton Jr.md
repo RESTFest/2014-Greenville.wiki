@@ -62,6 +62,6 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"></td>
+    <td valign="top"><a href="https://speakerdeck.com/statonjr/hypermedia-with-transit">SpeakerDeck</a></td>
   </tr>
 </table>
