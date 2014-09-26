@@ -245,6 +245,10 @@ Various Attendees</td>
   <a href="https://github.com/RESTFest/2014-Greenville/wiki/AdamMagaluk">Adam Magaluk</a><br/>
 <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/FrancoisCollins">Francois Collins</a></b>
  I'll think of something... I hope<br/>
+<a href="https://github.com/RESTFest/2014-Greenville/wiki/Dane_King">Dane King</a></b>
+ Putting the Design back into TDD<br/>
+
+
  </div>
 </td>
 </tr>
