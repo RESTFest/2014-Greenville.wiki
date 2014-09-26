@@ -7,7 +7,6 @@ We started sharing books and other readings with each other during the Friday se
  * [Intertwingled, Peter Morville]()
  ** Tons of book suggestions in the appendix
  * [AntiFragile]()
- * []()
  
 ---
 Extra Credit: [Steve Klabnik's Hypermedia Reading List](http://blog.steveklabnik.com/posts/2012-02-27-hypermedia-api-reading-list)
