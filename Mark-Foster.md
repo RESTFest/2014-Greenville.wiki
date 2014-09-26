@@ -23,35 +23,6 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
-  </tr>
-  <tr>
-    <th valign="top">Level</th>
-    <td valign="top">
-(<a href="Extended-Talk">Extended Talk</a> or <a href="Five-In-Five">Five-In-Five</a>) 
-    </td>
-  </tr>
-  <tr>
-    <th valign="top">Abstract</th>
-    <td valign="top">
-    </td>
-  </tr>
-  <tr>
-    <th valign="top">Supplemental</th>
-    <td valign="top">
-    </td>
-  </tr>
-  <tr>
-    <th valign="top">Slides</th>
-    <td valign="top">
-   </td>
-  </tr>
-</table>
-<!--
-<table>
-  <tr>
-    <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
     <td valign="top">A few thoughts on API design constraints</td>
   </tr>
   <tr>
@@ -71,4 +42,3 @@
     <td valign="top"><a href="https://drive.google.com/file/d/0B-kXg1L3T6prODI1ZVk3bWRxczg/edit?usp=sharing">Google Slides</a></td>
   </tr>
 </table>
--->
