@@ -115,6 +115,7 @@
 <div>
 <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/eric-oestrich">Eric Oestrich</a></b> - Showing off RspecApiDocumentation
 </div>
+<div><b>Rob Zazueta</b> - Descriptor Languages and the Real Promised Land of Hypermedia<br /></div>
 </td>
 </tr>
 <tr>
@@ -206,7 +207,6 @@ IPFS - The Permanent Web <a href="https://github.com/RESTFest/2014-Greenville/wi
 What is the IETF, how does it work, and why should I care? (Darrel Miller) <br/>
 RESTful Search API, requirements and approaches <a href="https://github.com/RESTFest/2014-Greenville/wiki/Phil-Marsteau">(Phil Marsteau)</a><br/>
 The last line of your API (Devin Rader) <br />
-<b>Rob Zazueta</b> - Descriptor Languages and the Real Promised Land of Hypermedia<br />
 vnd.error format - moving on <a href="https://github.com/RESTFest/2014-Greenville/wiki/Ben-Longden">(Ben Longden)</a><br/>
 Shelby Switzer <br />
 Various Attendees</td>
