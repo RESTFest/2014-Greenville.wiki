@@ -1,11 +1,12 @@
 <table>
   <tr>
     <td valign="top" width="20%">
+<img src="https://pbs.twimg.com/profile_images/28237092/large_mysterious_head.jpg" />
     </td>
     <td valign="top">
       <p>
         <ul>
-          <li>Architect at <a href="http://www.lonelyplanet.com/">Lonely Planet</a></li>
+          <li>Director of Technology at <a href="http://www.lonelyplanet.com/">Lonely Planet</a></li>
         </ul>
      </p>
     </td>
@@ -25,17 +26,18 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
+    <th valign="top" align="left">Falling into the pit of success</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
     <td valign="top">
-(<a href="Extended-Talk">Extended Talk</a> or <a href="Five-In-Five">Five-In-Five</a>) 
+Five-In-Five
     </td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
+Continuous delivery, BDD/TDD, microservices, REST: four ways we try to fall into the pit of success, something they have in common, and the conversations we need to have about REST.
     </td>
   </tr>
   <tr>
