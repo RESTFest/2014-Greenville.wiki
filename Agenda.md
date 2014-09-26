@@ -220,7 +220,12 @@ Various Attendees</td>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:00-3:30</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Afternoon FiveInFive Talks</strong> (about 6)<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">David Heath</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">David Heath<br/>
+ <div>
+ <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Francois-Boudreault">Francois Boudreault</a></b>
+ Some History (Since I'm old enough to talk about history)
+ </div>
+</td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-3:45</td>
