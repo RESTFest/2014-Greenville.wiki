@@ -1,3 +1,9 @@
+<table>
+<tr>
+<td><img width="128" src="https://avatars1.githubusercontent.com/u/8892155?v=2&s=460"></td>
+<td>aka <b>biscuit314</b><br/>michael@pointw.com<br/>michael.ottoson@greenshield.ca</td>
+</tr>
+</table>
 I am an Application Architect with Green Shield Canada.
 
 This is my first REST Fest, so please go easy on me :-)
