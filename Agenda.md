@@ -86,6 +86,7 @@
 <li><b>Tom Brooke</b> - Data Privacy and Consent Receipt</li>
 <li><strike><a href="https://github.com/RESTFest/2014-Greenville/wiki/Doug-Cone">Doug Cone</a> - RESTful Home Automation</strike></li>
 <li><b>Josh Wingstrom</b> - Hypermedia Clients and Protocols</li>
+<li><b>Alan Laidlaw</b> - Why we dont get hypermedia</li>
 </div>
 </td>
 </tr>
