@@ -7,7 +7,7 @@ Five-in-Five Talk
 
 [Slides Here (pdf)](https://github.com/tfredrich/RESTFest/blob/master/2014/HyperExpress%20-%205%20in%205.pdf?raw=true)
 
-[Image](https://raw.githubusercontent.com/tfredrich/RESTFest/master/2014/HyperExpress%20Component%20Overview.png)
+![Image](https://raw.githubusercontent.com/tfredrich/RESTFest/master/2014/HyperExpress%20Component%20Overview.png)
 
 Bio
 ===
