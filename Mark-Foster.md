@@ -39,6 +39,6 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"><a href="https://drive.google.com/file/d/0B-kXg1L3T6prODI1ZVk3bWRxczg/edit?usp=sharing">Google Slides</a></td>
+    <td valign="top"><a href="http://www.slideshare.net/fosrias/res-tfest-2014">Slideshare</a></td>
   </tr>
 </table>
