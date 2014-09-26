@@ -20,6 +20,28 @@
 <table>
   <tr>
     <th valign="top">Title</th>
+    <th valign="top" align="left">Documenting Hypermedia and State Machines</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top">[[Five in Five]]</td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top"><p>What are potential strategies for documenting Hypermedia, or the corresponding state machines that the APIs represent. </p></td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top"></td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top"></td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <th valign="top">Title</th>
     <th valign="top" align="left">Zetta: Hypermedia APIs for Devices</th>
   </tr>
   <tr>
