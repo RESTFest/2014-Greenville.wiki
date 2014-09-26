@@ -10,6 +10,7 @@ We started sharing books and other readings with each other during the Friday se
  * [The Checklist Manifesto]()
  * [City Water, City Life]()
  * [Superintelligence]()
+ * [Invisible Cities, Italo Calvino](https://en.wikipedia.org/wiki/Invisible_Cities)
 
 ## Articles
  * [Hypertext as a Agent of Change](http://aworkinglibrary.com/writing/hypertext-as-an-agent-of-change/)
