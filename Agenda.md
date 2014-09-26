@@ -254,7 +254,7 @@ Various Attendees</td>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:45-5:00</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Afternoon FiveInFive Talks</strong> (about 6)<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">Speakers TBD</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">[[Matthew Dobson]] - Documenting Hypermedia and corresponding state machines.</td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:00-5:30</td>
