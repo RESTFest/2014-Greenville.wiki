@@ -224,7 +224,7 @@ Various Attendees</td>
  <div>
  <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Francois-Boudreault">Francois Boudreault</a></b>
  Some History (Since I'm old enough to talk about history)<br/>
- <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Ted-Epstein">Ted Epstein</a></b><br/>
+ <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Ted-Epstein">Ted Epstein - </a></b><br/>
  D-Factors: How strong is your data contract?
  </div>
 </td>
