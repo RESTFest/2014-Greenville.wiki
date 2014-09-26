@@ -50,3 +50,4 @@ http://www.wyff4.com/news/greenville-goes-pink-for-komen-race-for-the-cure/28260
    * [How Do I Schedule an Extended Talk?](wiki/Extended-Talk)
    * [Read about Unconferences](wiki/Unconference)
    * [How Do I Sign Up for RESTFest?](wiki/Sign-Up)
+ * [RESTFest Reading List](wiki/reading-list)
