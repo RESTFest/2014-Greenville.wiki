@@ -13,3 +13,7 @@
     </td>
   <tr>
 </table>
+
+* [Bake off todos app](http://todos.oestri.ch/)
+* [Bake off todos app source code](https://github.com/oestrich/todos-restfest)
+* [RspecApiDocumentation](https://github.com/zipmark/rspec_api_documentation)
