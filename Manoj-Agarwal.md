@@ -65,7 +65,7 @@ I want to talk about Cross-origin resource sharing (CORS), and how it works from
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"></td>
+    <td valign="top">https://docs.google.com/presentation/d/1lfhcwSBxSPYGCEmKU9fVAeze-TRJyopDUOAqBLJ5xBU</td>
   </tr>
 </table>
 -->
