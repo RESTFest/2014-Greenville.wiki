@@ -42,12 +42,18 @@ Introducing <a href="https://github.com/hypergroup/hyper-json">hyper+json</a>, a
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
+    <ul>
+    <li><a href="https://github.com/poegroup/poe-ui">poe-ui</a></li>
+    <li><a href="https://github.com/hypergroup/ng-hyper">ng-hyper</a></li>
+    <li><a href="https://www.qzzr.com/">Qzzr</a> (<a href="https://www.qzzr.com/api">API</a>)</li>
+    <li><a href="http://hyper-chess.herokuapp.com/">hyper-chess</a> (<a href="https://github.com/hypergroup/hyper-chess">code</a>)</li>
+    </ul>
     </td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
     <td valign="top">
-   </td>
+    </td>
   </tr>
 </table>
 
