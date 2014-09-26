@@ -202,7 +202,7 @@ Hypermedia with Transit <a href="https://github.com/RESTFest/2014-Greenville/wik
 IPFS - The Permanent Web <a href="https://github.com/RESTFest/2014-Greenville/wiki/Joel-Clermont">(Joel Clermont)</a><br />
 What is the IETF, how does it work, and why should I care? (Darrel Miller) <br/>
 RESTful Search API, requirements and approaches <a href="https://github.com/RESTFest/2014-Greenville/wiki/Phil-Marsteau">(Phil Marsteau)</a><br/>
-The last line of your API (Devin Rader) </br>
+The last line of your API (Devin Rader) <br />
 Various Attendees</td>
 </tr>
 <tr>
