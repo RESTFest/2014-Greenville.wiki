@@ -240,6 +240,8 @@ Various Attendees</td>
  <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Ted-Epstein">Ted Epstein - </a></b><br/>
  D-Factors: How strong is your data contract?
   <a href="https://github.com/RESTFest/2014-Greenville/wiki/AdamMagaluk">Adam Magaluk</a>
+<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/FrancoisCollins">Francois Collins</a></b>
+ I'll think of something... I hope<br/>
  </div>
 </td>
 </tr>
