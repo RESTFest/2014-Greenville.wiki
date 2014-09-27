@@ -283,8 +283,6 @@ Retrofitting an existing platform <a href="https://github.com/RESTFest/2014-Gree
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
 
 <div>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Kevin-Swiber">Kevin Swiber</a></b>
- The Quickest Intro to Domain Driven Design<br/>
 </div>
 </td>
 </tr>
