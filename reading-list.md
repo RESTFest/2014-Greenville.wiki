@@ -14,13 +14,16 @@ We started sharing books and other readings with each other during the Friday se
  * [Ecological Approach to Visual Perception, James W. Gibson](http://www.amazon.com/The-Ecological-Approach-Visual-Perception/dp/0898599598)
  * [The Design of Everyday Things, Donald Norman](http://www.amazon.com/Design-Everyday-Things-Donald-Norman/dp/0465067107)
  * [Science and Sanity, Alfred Korzybski](http://www.amazon.com/Science-Sanity-Introduction-Non-Aristotelian-Semantics/dp/0937298018)
- * [The ETTO Principle: The Efficiency-Thoroughness Trade-Off](http://www.ashgate.com/isbn/9780754676782)
+ * [The ETTO Principle: The Efficiency-Thoroughness Trade-Off, Erik Hollnagel](http://www.ashgate.com/isbn/9780754676782)
  * [The Drunkard's Walk : How Randomness Rules our Lives](http://www.amazon.com/The-Drunkards-Walk-Randomness-Rules/dp/0307275175)
  * [Information : A Very Short Introduction](http://www.amazon.com/Information-A-Very-Short-Introduction/dp/0199551375)
  * [Memory Machines : The History of Hypertext](http://www.amazon.com/Memory-Machines-Evolution-Hypertext-Scholarship/dp/0857280600)
  * [The Cathedral and the Bazaar](http://shop.oreilly.com/product/9780596001087.do)
  * [Information: A History, a Theory, a Flood, James Gleick](http://www.amazon.com/The-Information-History-Theory-Flood/dp/1400096235)
- * []()
+ * [RESTful Web Services, Richardson and Ruby](http://shop.oreilly.com/product/9780596529260.do)
+ * [RESTful Web Services Cookbook, Subbu Allamaraju](http://shop.oreilly.com/product/9780596801694.do)
+ * [REST in Practice, Webber, Parastatidis, & Robinson](http://shop.oreilly.com/product/9780596805838.do)
+ * [RESTful Web APIs, Richardson, Amundsen](http://shop.oreilly.com/product/0636920028468.do)
  
 ## Articles
  * [Hypertext as a Agent of Change](http://aworkinglibrary.com/writing/hypertext-as-an-agent-of-change/)
