@@ -209,6 +209,7 @@ RESTful Search API, requirements and approaches <a href="https://github.com/REST
 The last line of your API (Devin Rader) <br />
 vnd.error format - moving on <a href="https://github.com/RESTFest/2014-Greenville/wiki/Ben-Longden">(Ben Longden)</a><br/>
 Shelby Switzer <br />
+What I have been working on <a href="https://github.com/RESTFest/2014-Greenville/wiki/Cameron-Esdaile">(Cameron Esdaile)</a> <br />
 Various Attendees</td>
 </tr>
 <tr>
