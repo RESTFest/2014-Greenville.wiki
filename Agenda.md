@@ -224,7 +224,8 @@ What I have been working on <a href="https://github.com/RESTFest/2014-Greenville
 <div>
 <b>[[Patrick Mueller]]</b> - <a href="http://pmuellr.github.io/slides/2014/09-server-sent-events/">Server-Sent Events - another weird HTTP thang</a><br/>
 <b>[[Matthew Dobson]]</b> - Documenting Hypermedia and corresponding state machines.<br/>
-<b>[[Dane King]]</b> Putting the Design back into TDD
+<b>[[Dane King]]</b> - Putting the Design back into TDD.<br/>
+<b>Ryan McAllen - Fight to Win: Know your Enemy.<br />
 </div>
 </td>
 </tr>
