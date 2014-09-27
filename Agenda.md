@@ -221,7 +221,7 @@ What I have been working on <a href="https://github.com/RESTFest/2014-Greenville
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">11:00-12:00</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>More FiveInFive Talks</strong> (about 5)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
-<div>[[Patrick Mueller]] - Server-Sent Events - another weird HTTP thang</div>
+<div>[[Patrick Mueller]] - Server-Sent Events - another weird HTTP thang [[Matthew Dobson]] - Documenting Hypermedia and corresponding state machines.</div>
 </td>
 </tr>
 <tr>
@@ -273,7 +273,7 @@ What I have been working on <a href="https://github.com/RESTFest/2014-Greenville
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Afternoon FiveInFive Talks</strong> (about 6)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
 
-<div>[[Matthew Dobson]] - Documenting Hypermedia and corresponding state machines.</div>
+<div></div>
 </td>
 </tr>
 <tr>
