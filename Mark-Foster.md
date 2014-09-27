@@ -4,9 +4,15 @@
      
     </td>
     <td valign="top">
+      <ul>
+         <li>
       <p>Sr. Director of Platform Development at  
 <a href="http://www.apiary.io/" title="apiary">Apiary</a>
 </p>
+         </li>
+         <li>
+           <a href="https://github.com/the-hypermedia-project/charter>The Hypermedia Project Charter</a>
+         </li>
     </td>
     <td valign="top">
       <ul>
