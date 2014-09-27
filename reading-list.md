@@ -11,9 +11,13 @@ We started sharing books and other readings with each other during the Friday se
  * [City Water, City Life]()
  * [Superintelligence]()
  * [Invisible Cities, Italo Calvino](https://en.wikipedia.org/wiki/Invisible_Cities)
+ * [Ecological Approach to Visual Perception, James W. Gibson](http://www.amazon.com/The-Ecological-Approach-Visual-Perception/dp/0898599598)
+ * [The Design of Everyday Things, Donald Norman](http://www.amazon.com/Design-Everyday-Things-Donald-Norman/dp/0465067107)
+ * [Science and Sanity, Alfred Korzybski](http://www.amazon.com/Science-Sanity-Introduction-Non-Aristotelian-Semantics/dp/0937298018)
 
 ## Articles
  * [Hypertext as a Agent of Change](http://aworkinglibrary.com/writing/hypertext-as-an-agent-of-change/)
+ * [REST APIs must be hypertext-driven, Roy T. Fielding](http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven)
  
 ## Video List
  * [Simon Wardleys keynote at OSCON](https://www.youtube.com/watch?v=NnFeIt-uaEc)
