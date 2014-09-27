@@ -38,8 +38,7 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">
-   </td>
+    <td valign="top"><a href="https://speakerdeck.com/statonjr/a-tale-of-two-teams">SpeakerDeck</a></td>
   </tr>
 </table>
 
