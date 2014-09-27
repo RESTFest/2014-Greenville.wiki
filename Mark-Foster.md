@@ -11,8 +11,9 @@
 </p>
          </li>
          <li>
-           <a href="https://github.com/the-hypermedia-project/charter>The Hypermedia Project Charter</a>
+           <a href="https://github.com/the-hypermedia-project/charter">The Hypermedia Project Charter</a>
          </li>
+       </ul>
     </td>
     <td valign="top">
       <ul>
