@@ -34,7 +34,12 @@
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top"></td>
+    <td valign="top">
+     <ul>
+       <li><a href="http://zettajs.org">http://zettajs.org</a></li>
+       <li><a href="https://github.com/zettajs/zetta">https://github.com/zettajs/zetta</a></li>
+     </ul>
+    </td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
