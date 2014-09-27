@@ -17,3 +17,11 @@
 * [Bake off todos app](http://todos.oestri.ch/)
 * [Bake off todos app source code](https://github.com/oestrich/todos-restfest)
 * [RspecApiDocumentation](https://github.com/zipmark/rspec_api_documentation)
+
+## Links from 5in5
+* [https://github.com/zipmark/rspec_api_documentation](https://github.com/zipmark/rspec_api_documentation)
+* [http://todos.oestri.ch/docs](http://todos.oestri.ch/docs)
+* [https://developers.digitalocean.com/](https://developers.digitalocean.com/)
+* [https://github.com/smartlogic/raddocs](https://github.com/smartlogic/raddocs)
+* [https://github.com/zipmark/rspec_api_documentation/pull/131](https://github.com/zipmark/rspec_api_documentation/pull/131)
+* [https://github.com/smartlogic/smartchat-api](https://github.com/smartlogic/smartchat-api)
