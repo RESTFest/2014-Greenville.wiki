@@ -209,7 +209,7 @@ RESTful Search API, requirements and approaches <a href="https://github.com/REST
 vnd.error format - then and now <a href="https://github.com/RESTFest/2014-Greenville/wiki/Ben-Longden">(Ben Longden)</a><br/>
 <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Michael-Ottoson">Michael Ottoson</a></b>
  It will be a surprise - esp. to me<br/>
-Shelby Switzer <br />
+<a href="https://github.com/RESTFest/2014-Greenville/wiki/Shelby-Switzer">Shelby Switzer</a> <br />
 What I have been working on <a href="https://github.com/RESTFest/2014-Greenville/wiki/Cameron-Esdaile">(Cameron Esdaile)</a></td>
 </tr>
 <tr>
