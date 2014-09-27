@@ -80,4 +80,5 @@ distributed hypermedia system. (_Anon_)
     *    XML-RPC was the first approach for this
     *    violates REST because there is no uniform interface
     *    also violates REST because there is no hypermedia (HATEOAS)
+
 ------
