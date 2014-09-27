@@ -210,7 +210,7 @@ vnd.error format - then and now <a href="https://github.com/RESTFest/2014-Greenv
 <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Michael-Ottoson">Michael Ottoson</a></b>
  It will be a surprise - esp. to me<br/>
 <a href="https://github.com/RESTFest/2014-Greenville/wiki/Shelby-Switzer">Shelby Switzer</a> <br />
-What I have been working on <a href="https://github.com/RESTFest/2014-Greenville/wiki/Cameron-Esdaile">(Cameron Esdaile)</a></td>
+Retrofitting an existing platform <a href="https://github.com/RESTFest/2014-Greenville/wiki/Cameron-Esdaile">(Cameron Esdaile)</a></td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">10:45-11:00</td>
