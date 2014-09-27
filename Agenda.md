@@ -228,7 +228,7 @@ What I have been working on <a href="https://github.com/RESTFest/2014-Greenville
 <b>Ryan McAllen</b> - Fight to Win: Know your Enemy.<br />
 <strong>John Wheeler</strong> - Data for the <em>REST</em> of us.<br />
 </div>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/court-brown">Court Brown</a></b> - What are the biggest pit falls of REST?
+<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/court-brown">Court Brown</a></b> - What are the biggest pit falls of REST?<br />
 <strong>[[Lukas Linhart]]</strong> - MIA<br />
 </td>
 </tr>
