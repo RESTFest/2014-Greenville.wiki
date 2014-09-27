@@ -20,6 +20,7 @@ We started sharing books and other readings with each other during the Friday se
  * [Memory Machines : The History of Hypertext](http://www.amazon.com/Memory-Machines-Evolution-Hypertext-Scholarship/dp/0857280600)
  * [The Cathedral and the Bazaar](http://shop.oreilly.com/product/9780596001087.do)
  * [Information: A History, a Theory, a Flood, James Gleick](http://www.amazon.com/The-Information-History-Theory-Flood/dp/1400096235)
+ * [The Spider and the Starfish] (http://www.amazon.com/Starfish-Spider-Unstoppable-Leaderless-Organizations/dp/1591841836)
  * [RESTful Web Services, Richardson and Ruby](http://shop.oreilly.com/product/9780596529260.do)
  * [RESTful Web Services Cookbook, Subbu Allamaraju](http://shop.oreilly.com/product/9780596801694.do)
  * [REST in Practice, Webber, Parastatidis, & Robinson](http://shop.oreilly.com/product/9780596805838.do)
