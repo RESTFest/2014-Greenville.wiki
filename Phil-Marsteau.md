@@ -62,7 +62,7 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"></td>
+    <td valign="top"><a href="http://www.slideshare.net/pmarsteau/phil-marsteau-rest-fest-2014-restful-search-api">Slides</a></td>
   </tr>
 </table>
 -->
