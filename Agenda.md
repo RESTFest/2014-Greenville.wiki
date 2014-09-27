@@ -206,6 +206,8 @@
 IPFS - The Permanent Web <a href="https://github.com/RESTFest/2014-Greenville/wiki/Joel-Clermont">(Joel Clermont)</a><br />
 What is the IETF, how does it work, and why should I care? (Darrel Miller) <br/>
 RESTful Search API, requirements and approaches <a href="https://github.com/RESTFest/2014-Greenville/wiki/Phil-Marsteau">(Phil Marsteau)</a><br/>
+<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Michael-Ottoson">Michael Ottoson</a></b>
+ It will be a surprise - esp. to me<br/>
 vnd.error format - moving on <a href="https://github.com/RESTFest/2014-Greenville/wiki/Ben-Longden">(Ben Longden)</a><br/>
 Shelby Switzer <br />
 What I have been working on <a href="https://github.com/RESTFest/2014-Greenville/wiki/Cameron-Esdaile">(Cameron Esdaile)</a></td>
@@ -247,8 +249,6 @@ What I have been working on <a href="https://github.com/RESTFest/2014-Greenville
  <div>
  <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Francois-Boudreault">Francois Boudreault</a></b>
  Some History (Since I'm old enough to talk about history)<br/>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Michael-Ottoson">Michael Ottoson</a></b>
- It will be a surprise - esp. to me<br/>
  <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Ted-Epstein">Ted Epstein - </a></b><br/>
  D-Factors: How strong is your data contract?
   <a href="https://github.com/RESTFest/2014-Greenville/wiki/AdamMagaluk">Adam Magaluk</a><br/>
