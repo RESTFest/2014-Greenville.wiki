@@ -38,6 +38,8 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"></td>
+    <td valign="top">
+      <a href="http://www.slideshare.net/kswiber/reactive-hypermedia-a">Reactive Hypermedia Slides</a>
+    </td>
   </tr>
 </table>
