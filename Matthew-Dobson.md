@@ -58,6 +58,6 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"></td>
+    <td valign="top">Sample code link https://github.com/zettajs/zetta-j5-sample</td>
   </tr>
 </table>
