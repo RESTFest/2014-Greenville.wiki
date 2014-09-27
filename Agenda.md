@@ -229,7 +229,6 @@ What I have been working on <a href="https://github.com/RESTFest/2014-Greenville
 <strong>John Wheeler</strong> - Data for the <em>REST</em> of us.<br />
 </div>
 <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/court-brown">Court Brown</a></b> - What are the biggest pit falls of REST?<br />
-<strong>[[Lukas Linhart]]</strong> - MIA<br />
 </td>
 </tr>
 <tr>
@@ -257,6 +256,7 @@ What I have been working on <a href="https://github.com/RESTFest/2014-Greenville
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Afternoon FiveInFive Talks</strong> (about 6)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">David Heath<br/>
  <div>
+<strong>[[Lukas Linhart]]</strong> - MIA<br />
  <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Francois-Boudreault">Francois Boudreault</a></b>
  Some History (Since I'm old enough to talk about history)<br/>
  <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Ted-Epstein">Ted Epstein - </a></b><br/>
