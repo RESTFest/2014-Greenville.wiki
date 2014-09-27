@@ -76,7 +76,8 @@ distributed hypermedia system. (_Anon_)
     *    HTTP is built according to RESTful principles
     *    services are built on top of Web standards without misusing them
     *    most importantly, HTTP is an application protocol (not a transport protocol)
-3.  Anything that uses HTTP and XML (XML without SOAP)
+3.  Anything that uses HTTP and XML/JSON (XML without SOAP)
     *    XML-RPC was the first approach for this
     *    violates REST because there is no uniform interface
+    *    also violates REST because there is no hypermedia (HATEOAS)
 ------
