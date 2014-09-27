@@ -7,7 +7,7 @@ I am a developer for [McClatchy Interactive](http://www.mcclatchyinteractive.com
 - personal: court.c.brown@gmail.com
 
 
-## 5-in-5
+## 5-in-5:
 What are the biggest pitfalls of REST?
 * Clashes with competing philosophies
 * Common crippling mistakes
