@@ -65,4 +65,18 @@ distributed hypermedia system. (_Anon_)
 
 * REST (REpresentational State Transfer) is the name given to an architectural style for networked software. The REST architectural style was first identified by Roy Fielding and is documented in his dissertation[Architectural Styles and the Design of Network-based Software Architectures]. The same term ("REST") and related terms ("RESTful", "Pragmatic REST", "High REST/Low REST" and others) can also be used to refer to a varying collection of design patterns for implementing services on the web over HTTP. Fielding addresses this discrepancy in the use of the term "REST" in his 2008 blog post, "REST APIs must be hypertext-driven." (Mike Amundsen)
 
+##### Erik Wilde's (@dret)'s "of course every proper definition of REST links to it's origin" definition:
+
+[REST](http://dret.net/netdret/docs/rest-icwe2010/rest#%284%29) is three things, and while it actually is the first thing, most people think it's the second one. That's fine, let's just make sure that we're clear about it not being the third one.
+
+1.  An architectural style for building loosely coupled systems
+    *    defined by a set of general constraints (principles)
+    *    the Web (URI/HTTP/HTML/XML) is an instance of this style
+2.  The Web used correctly (i.e., not using the Web as transport)
+    *    HTTP is built according to RESTful principles
+    *    services are built on top of Web standards without misusing them
+    *    most importantly, HTTP is an application protocol (not a transport protocol)
+3.  Anything that uses HTTP and XML (XML without SOAP)
+    *    XML-RPC was the first approach for this
+    *    violates REST because there is no uniform interface
 ------
