@@ -268,8 +268,6 @@ Retrofitting an existing platform <a href="https://github.com/RESTFest/2014-Gree
  Scaling API Design<br/>
 <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Sean-Cribbs">Sean Cribbs</a></b>
  Niggling Conneg<br/>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Kevin-Swiber">Kevin Swiber</a></b>
- The Quickest Intro to Domain Driven Design<br/>
  </div>
 </td>
 </tr>
@@ -280,10 +278,14 @@ Retrofitting an existing platform <a href="https://github.com/RESTFest/2014-Gree
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:45-5:00</td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Afternoon FiveInFive Talks</strong> (about 6)<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Afternoon FiveInFive Talks</strong> (about 6)<br />
+</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
 
-<div></div>
+<div>
+<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Kevin-Swiber">Kevin Swiber</a></b>
+ The Quickest Intro to Domain Driven Design<br/>
+</div>
 </td>
 </tr>
 <tr>
