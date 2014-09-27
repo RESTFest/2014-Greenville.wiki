@@ -54,27 +54,30 @@ REST demands we think about resources, representations, and rich interactions; h
    </td>
   </tr>
 </table>
-<!--
+
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
+    <th valign="top" align="left">Niggling Conneg</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"></td>
+    <td valign="top">Five-in-Five</td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top"></td>
+    <td valign="top"><p>How should web servers respond when it they are unable to satisfy the client's representational constraints? The HTTP RFCs are a little vague on the matter. These are some possibilities of what some "correct" responses might be.</p>
+<p>This 5-in-5 talk came from discussions I had with Darrel Miller, Mike Amundsen and Larry Staton, Jr. at RESTfest 2014.</p>
+</td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top"></td>
+    <td valign="top">
+     <a href="http://www.w3.org/Home.foo">Example of 300 response on W3C site</a>
+    </td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"></td>
+    <td valign="top"><a href="https://speakerdeck.com/seancribbs/niggling-conneg">SpeakerDeck</a></td>
   </tr>
 </table>
--->
