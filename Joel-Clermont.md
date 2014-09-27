@@ -53,7 +53,7 @@
   <tr>
     <th valign="top">Slides</th>
     <td valign="top">
-(will post after talk)
+        <a href="https://speakerdeck.com/jclermont/ipfs-the-permanent-web">IFPS - The Permanent Web</a>
    </td>
   </tr>
 </table>
