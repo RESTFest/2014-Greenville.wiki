@@ -266,8 +266,8 @@ What I have been working on <a href="https://github.com/RESTFest/2014-Greenville
  I'll think of something... I hope<br/>
 <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Jason-Harmon">Jason Harmon</a></b>
  Scaling API Design<br/>
-
-
+<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Sean-Cribbs">Sean Cribbs</a></b>
+ Niggling Conneg<br/>
 
  </div>
 </td>
@@ -304,6 +304,6 @@ What I have been working on <a href="https://github.com/RESTFest/2014-Greenville
 </tr>
 </tbody>
 </table>
-			</div>
+</div>
 </div>
 <!-- main ends here -->
