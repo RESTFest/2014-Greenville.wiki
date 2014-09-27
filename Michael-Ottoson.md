@@ -13,3 +13,5 @@ I first started learning about REST 3 years ago.  As a hobbyist I created what I
 What I learned during that effort I brought to work, learned about hypermedia, and helped guide our first internal implementations of a true hypermedia API.
 
 I can't wait to meet you all, learn from you.  They say there's no such thing as a dumb question.  I'm bringing lots of them.
+
+Here is my <a href=http://www.slideshare.net/michaelottoson/biscuit314-rest-fest2014">5 in 5 slide deck</a>.  I promised to present the abstract resource model / HAL formatter I wrote.  I'll put that up on github soon and link from here when it's there.
