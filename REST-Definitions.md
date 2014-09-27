@@ -67,7 +67,7 @@ distributed hypermedia system. (_Anon_)
 
 ##### Erik Wilde's ([@dret](http://www.twitter.com/dret)) "it's complicated" definition:
 
-[REST](http://dret.net/netdret/docs/rest-icwe2010/rest#%284%29) is three things, and while it actually is the first thing, most people think it's the second one. That's fine, let's just make sure that we're clear about it not being the third one.
+[REST is (at least) three things](http://dret.net/netdret/docs/rest-icwe2010/rest#%284%29), and while it actually is the first thing, most people think it's the second one. That's fine, let's just make sure that we're clear about it not being the third one.
 
 1.  An architectural style for building loosely coupled systems
     *    defined by a set of general constraints (principles)
