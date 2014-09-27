@@ -200,7 +200,7 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:45-19:45</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:45-10:45</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Morning FiveInFive Talks</strong> (about 6)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
 IPFS - The Permanent Web <a href="https://github.com/RESTFest/2014-Greenville/wiki/Joel-Clermont">(Joel Clermont)</a><br />
