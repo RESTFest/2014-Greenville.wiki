@@ -222,9 +222,9 @@ What I have been working on <a href="https://github.com/RESTFest/2014-Greenville
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>More FiveInFive Talks</strong> (about 5)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
 <div>
-[[Patrick Mueller]] - <a href="http://pmuellr.github.io/slides/2014/09-server-sent-events/">Server-Sent Events - another weird HTTP thang</a><br/>
-[[Matthew Dobson]] - Documenting Hypermedia and corresponding state machines.<br/>
-[[Dane King]] Putting the Design back into TDD
+<b>[[Patrick Mueller]]</b> - <a href="http://pmuellr.github.io/slides/2014/09-server-sent-events/">Server-Sent Events - another weird HTTP thang</a><br/>
+<b>[[Matthew Dobson]]</b> - Documenting Hypermedia and corresponding state machines.<br/>
+<b>[[Dane King]]</b> Putting the Design back into TDD
 </div>
 </td>
 </tr>
