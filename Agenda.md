@@ -268,7 +268,8 @@ Retrofitting an existing platform <a href="https://github.com/RESTFest/2014-Gree
  Scaling API Design<br/>
 <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Sean-Cribbs">Sean Cribbs</a></b>
  Niggling Conneg<br/>
-
+<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Kevin-Swiber">Kevin Swiber</a></b>
+ The Quickest Intro to Domain Driven Design<br/>
  </div>
 </td>
 </tr>
