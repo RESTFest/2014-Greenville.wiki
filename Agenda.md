@@ -257,6 +257,8 @@ What I have been working on <a href="https://github.com/RESTFest/2014-Greenville
   <a href="https://github.com/RESTFest/2014-Greenville/wiki/AdamMagaluk">Adam Magaluk</a><br/>
 <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/FrancoisCollins">Francois Collins</a></b>
  I'll think of something... I hope<br/>
+<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/JasonHarmon">Jason Harmon</a></b>
+ Scaling API Design<br/>
 
 
 
