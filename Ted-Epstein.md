@@ -43,10 +43,6 @@
         on shared data definitions.</p>
       </td>
     </tr>
-    <tr>
-      <th valign="top">Slides</th>
-      <td valign="top"></td>
-    </tr>
   </table>
 
   <table>
@@ -83,7 +79,7 @@
     </tr>
     <tr>
       <th valign="top">Slides</th>
-      <td valign="top"></td>
+      <td valign="top"><a href="http://www.slideshare.net/TedEpstein/d-factor"http://www.slideshare.net/TedEpstein/d-factor</a></td>
     </tr>
   </table>
 
