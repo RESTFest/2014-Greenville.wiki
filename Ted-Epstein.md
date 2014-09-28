@@ -79,7 +79,7 @@
     </tr>
     <tr>
       <th valign="top">Slides</th>
-      <td valign="top"><a href="http://www.slideshare.net/TedEpstein/d-factor"http://www.slideshare.net/TedEpstein/d-factor</a></td>
+      <td valign="top"><a href="http://www.slideshare.net/TedEpstein/d-factor">http://www.slideshare.net/TedEpstein/d-factor</a></td>
     </tr>
   </table>
 
