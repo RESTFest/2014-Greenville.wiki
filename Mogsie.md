@@ -5,3 +5,9 @@ At REST Fest 2013 I had the honour of hosting the hack day, which exploded in a 
 Talk proposal
 -------------
 This year I hope to bring some more love of State Machines to REST Fest.  I have an extended talk where I try to show how really cool things happen if you take Statecharts and apply them to user interfaces.  The talk introduces state charts, and the typical complexity of UI code, and what happens when you fuse the two.
+
+The slides are available here:
+https://docs.google.com/presentation/d/14Uv3z25Z7DwbYD4SZzU5biQUPnBmED_6Tiv89dBXrTo/present
+
+The code from the demo is available here:
+https://github.com/RESTFest/2014-Greenville/tree/master/demos/mooooogle
