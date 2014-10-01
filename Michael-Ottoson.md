@@ -14,4 +14,5 @@ What I learned during that effort I brought to work, learned about hypermedia, a
 
 I can't wait to meet you all, learn from you.  They say there's no such thing as a dumb question.  I'm bringing lots of them.
 
-Here is my <a href=http://www.slideshare.net/michaelottoson/biscuit314-rest-fest2014">5 in 5 slide deck</a>.  I promised to present the abstract resource model / HAL formatter I wrote.  I'll put that up on github soon and link from here when it's there.
+* Here is my <a href=http://www.slideshare.net/michaelottoson/biscuit314-rest-fest2014">5 in 5 slide deck</a>.
+* Here is the <a href=https://github.com/biscuit314/PointW.WebApi.ResourceModel>GitHub repos</a> for the HAL Formatter I mentioned (the one we used during the bake-off).
