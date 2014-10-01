@@ -24,8 +24,8 @@
 <h3>Proposed Talks</h3>
 <table>
   <tr>
-    <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
+    <th valign="top">This works, right?</th>
+    <th valign="top" align="left"><a href="http://prezi.com/kav4qxl6luih/edit/#75_85835466">presentation</a></th>
   </tr>
   <tr>
     <th valign="top">Level</th>
