@@ -24,8 +24,8 @@
 <h3>Proposed Talks</h3>
 <table>
   <tr>
-    <th valign="top">This works, right?</th>
-    <th valign="top" align="left"><a href="http://prezi.com/kav4qxl6luih/edit/#75_85835466">presentation</a></th>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">This works, right?</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -46,6 +46,7 @@
   <tr>
     <th valign="top">Slides</th>
     <td valign="top">
+      <a href="http://prezi.com/kav4qxl6luih/edit/#75_85835466">presentation</a>
    </td>
   </tr>
 </table>
