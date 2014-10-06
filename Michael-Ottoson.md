@@ -15,4 +15,4 @@ What I learned during that effort I brought to work, learned about hypermedia, a
 I can't wait to meet you all, learn from you.  They say there's no such thing as a dumb question.  I'm bringing lots of them.
 
 * Here is my <a href=http://www.slideshare.net/michaelottoson/biscuit314-rest-fest2014">5 in 5 slide deck</a>.
-* Here is the <a href=https://github.com/biscuit314/PointW.WebApi.ResourceModel>GitHub repos</a> for the HAL Formatter I mentioned (the one we used during the bake-off).
+* Here is the <a href=https://github.com/biscuit314/PointW.WebApi.ResourceModel>GitHub repos</a> for the HAL Formatter I mentioned (the one we used during the bake-off).  It is now more than a HAL formatter.  See the docs for more details.
