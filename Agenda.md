@@ -283,6 +283,7 @@ Retrofitting an existing platform <a href="https://github.com/RESTFest/2014-Gree
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
 
 <div>
+<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Dilip Krishnan">Dilip Krishnan</a></b> - Using <a href="http://swagger.io">swagger</a> To Bridge The <a href="https://www.youtube.com/watch?v=UkAt9XSOfaE&ab_channel=CAAPIManagement">"Semantic Gap"</a><br/> 
 </div>
 </td>
 </tr>
